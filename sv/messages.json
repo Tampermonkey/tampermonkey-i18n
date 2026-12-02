@@ -1,0 +1,2427 @@
+{
+    "extName": {
+        "message": "Tampermonkey"
+    },
+    "extNameBeta": {
+        "message": "Tampermonkey BETA"
+    },
+    "extNameLegacy": {
+        "message": "Tampermonkey Legacy"
+    },
+    "extNameClassic": {
+        "message": "Tampermonkey Classic"
+    },
+    "extShortName": {
+        "message": "Tampermonkey"
+    },
+    "extShortNameBeta": {
+        "message": "TM BETA"
+    },
+    "extShortNameLegacy": {
+        "message": "TM Legacy"
+    },
+    "extShortNameClassic": {
+        "message": "TM Classic"
+    },
+    "extDescription": {
+        "message": "Anpassa webben som du vill med användarskript"
+    },
+    "1": {
+        "message": "1"
+    },
+    "2": {
+        "message": "2"
+    },
+    "3": {
+        "message": "3"
+    },
+    "4": {
+        "message": "4"
+    },
+    "5": {
+        "message": "5"
+    },
+    "6": {
+        "message": "6"
+    },
+    "7": {
+        "message": "7"
+    },
+    "8": {
+        "message": "8"
+    },
+    "9": {
+        "message": "9"
+    },
+    "10": {
+        "message": "10"
+    },
+    "11": {
+        "message": "11"
+    },
+    "0count0_changes_exported": {
+        "message": "Exporterade ändringar: $count$",
+        "placeholders": {
+            "count": {
+                "content": "$1"
+            }
+        }
+    },
+    "0count0_changes_imported": {
+        "message": "Importerade ändringar: $count$",
+        "placeholders": {
+            "count": {
+                "content": "$1"
+            }
+        }
+    },
+    "0count0_errors_or_hints_were_found_": {
+        "message": "Antal fel eller tips: $count$.",
+        "placeholders": {
+            "count": {
+                "content": "$1"
+            }
+        }
+    },
+    "0name0_0version0_is_available__Please_re_start_your_browser_to_update_": {
+        "message": "Nu finns $name$ $version$.\nStarta om webbläsaren för att påbörja uppdateringen.",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            },
+            "version": {
+                "content": "$2"
+            }
+        }
+    },
+    "0name0_Your_service_bot": {
+        "message": "$name$ – din hjälprobot",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_Bytes": {
+        "message": "$number$ B",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_GB": {
+        "message": "$number$ GB",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_KB": {
+        "message": "$number$ KB",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_MB": {
+        "message": "$number$ MB",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_TB": {
+        "message": "$number$ TB",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_days": {
+        "message": "$number$ d",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_hours": {
+        "message": "$number$ h",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_minutes": {
+        "message": "$number$ min",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "15_Seconds": {
+        "message": "15 sekunder"
+    },
+    "1_Hour": {
+        "message": "1 timme"
+    },
+    "1_Minute": {
+        "message": "1 minut"
+    },
+    "30_Seconds": {
+        "message": "30 sekunder"
+    },
+    "5_Minutes": {
+        "message": "5 minuter"
+    },
+    "A_recheck_of_the_GreaseMonkey_FF_compatibility_options_may_be_required_in_order_to_run_this_script_": {
+        "message": "Du kan behöva se över kompatibilitetsinställningarna för Greasemonkey och Firefox för att kunna köra skriptet."
+    },
+    "A_reload_is_required": {
+        "message": "Sidan måste läsas in på nytt.\nAlla ändringar som inte har sparats går förlorade!"
+    },
+    "A_request_to_a_cross_origin_resource_is_nothing_unusual__You_just_have_to_check_whether_this_script_has_a_good_reason_to_access_this_domain__For_example_there_are_only_a_very_few_reasons_for_a_userscript_to_contact_your_bank__Please_note_that_userscript_authors_can_avoid_this_dialog_by_adding_@connect_tags_to_their_scripts__You_can_change_your_opinion_at_any_time_at_the_scripts_settings_tab_": {
+        "message": "Det är vanligt att ett skript begär åtkomst till resurser från ett annat ursprung.\nKontrollera att skriptet har goda skäl att kontakta just den här domänen.\nDet finns till exempel få skäl för ett användarskript att kontakta din bank.\n\nSkriptutvecklare kan undvika den här frågan genom att lägga till [url=$connect$]@connect-taggar[/url] i sina skript.\n\nDu kan när som helst ändra ditt val på skriptets [url=$settings$]inställningsflik[/url].",
+        "placeholders": {
+            "connect": {
+                "content": "$1"
+            },
+            "settings": {
+                "content": "$2"
+            }
+        }
+    },
+    "A_userscript_wants_to_access_a_cross_origin_resource_": {
+        "message": "Ett användarskript vill komma åt en resurs från ett annat ursprung."
+    },
+    "Aborted_by_user": {
+        "message": "Avbröts av användaren"
+    },
+    "Action": {
+        "message": "Åtgärd"
+    },
+    "Action_Menu": {
+        "message": "Åtgärdsmeny"
+    },
+    "Action_failed": {
+        "message": "Åtgärden misslyckades"
+    },
+    "Actions": {
+        "message": "Åtgärder"
+    },
+    "Add": {
+        "message": "Lägg till"
+    },
+    "Add_GM_functions_to_this_or_window": {
+        "message": "Lägg till GM-funktioner i this eller window"
+    },
+    "Add_Selection_Above": {
+        "message": "Lägg till en markering ovanför"
+    },
+    "Add_Selection_Below": {
+        "message": "Lägg till en markering nedanför"
+    },
+    "Add_TM_to_CSP": {
+        "message": "Ändra befintliga HTTP-huvuden för innehållssäkerhetspolicyn (CSP)"
+    },
+    "Add_Tag": {
+        "message": "Lägg till tagg"
+    },
+    "Add_Tag_to_System": {
+        "message": "Lägg till taggen i systemets lista"
+    },
+    "Add_Tampermonkey_to_the_site_s_content_csp": {
+        "message": "Lägg till Tampermonkey i HTML-dokumentets innehållssäkerhetspolicy (CSP)"
+    },
+    "Add_as_0clude0": {
+        "message": "Lägg till som $clude$",
+        "placeholders": {
+            "clude": {
+                "content": "$1"
+            }
+        }
+    },
+    "Add_cursor_to_next_line": {
+        "message": "Lägg till en markör på nästa rad"
+    },
+    "Add_cursor_to_prev_line": {
+        "message": "Lägg till en markör på föregående rad"
+    },
+    "Add_new_script___": {
+        "message": "Skapa ett nytt skript…"
+    },
+    "Add_to_icon_badge_text": {
+        "message": "Lägg till i ikonmärkets text"
+    },
+    "Advanced": {
+        "message": "Avancerat"
+    },
+    "All": {
+        "message": "Alla"
+    },
+    "All_but_HttpOnly": {
+        "message": "Alla utom skyddade kakor (HttpOnly)"
+    },
+    "All_local_files": {
+        "message": "Alla lokala filer"
+    },
+    "All_modifications_are_only_kept_a_few_moments_Reconfigure_the_0name0_option_to_save_them_permanently_": {
+        "message": "Ändringarna sparas bara en kort stund. Ändra inställningen ”$name$” om du vill spara dem permanent.",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "All_script_settings_will_be_reset_": {
+        "message": "Alla skriptinställningar kommer att återställas!"
+    },
+    "All_tabs": {
+        "message": "Alla flikar"
+    },
+    "Allow_Tampermonkey_to_collect_anonymous_statistics": {
+        "message": "Låt Tampermonkey samla in anonym statistik via en egen Matomo-installation. Statistiken hjälper mig att förbättra Tampermonkey och avgöra vad jag ska prioritera i utvecklingen. Du kan stänga av insamlingen om du vill."
+    },
+    "Allow_communication_with_cooperate_pages": {
+        "message": "Tillåt kommunikation med samarbetande webbplatser"
+    },
+    "Allow_headers_to_be_modified_by_scripts": {
+        "message": "Tillåt skript att ändra HTTP-huvuden"
+    },
+    "Allow_once": {
+        "message": "Tillåt en gång"
+    },
+    "Allow_scripts_to_run_scripts_in": {
+        "message": "Fliktyper där skript körs som standard"
+    },
+    "Alltime_running_instances": {
+        "message": "Totalt antal körda instanser"
+    },
+    "Always": {
+        "message": "Alltid"
+    },
+    "Always_allow": {
+        "message": "Tillåt alltid"
+    },
+    "Always_allow_all_domains": {
+        "message": "Tillåt alltid alla domäner"
+    },
+    "Always_allow_domain": {
+        "message": "Tillåt alltid domänen"
+    },
+    "Always_ask": {
+        "message": "Fråga alltid"
+    },
+    "Always_forbid": {
+        "message": "Neka alltid"
+    },
+    "Always_forbid_domain": {
+        "message": "Neka alltid åtkomst till domänen"
+    },
+    "An_error_occured_during_import_": {
+        "message": "Ett fel uppstod vid importen."
+    },
+    "An_internal_error_occured_Do_you_want_to_visit_the_forum_": {
+        "message": "Ett internt fel uppstod. Om problemet kvarstår efter att du har startat om webbläsaren kan du klicka på OK och rapportera det i forumet.\n\nVill du besöka Tampermonkeys forum?"
+    },
+    "Anonymous_statistics": {
+        "message": "Anonym statistik"
+    },
+    "Antifeature__0name0__0description0": {
+        "message": "Innehåller $name$: $description$",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            },
+            "description": {
+                "content": "$2"
+            }
+        }
+    },
+    "Antifeature_ads": {
+        "message": "Annonser"
+    },
+    "Antifeature_miner": {
+        "message": "Utvinning av kryptovaluta"
+    },
+    "Antifeature_no_details": {
+        "message": "Inga detaljer angivna"
+    },
+    "Antifeature_other": {
+        "message": "en oönskad funktion"
+    },
+    "Antifeature_tracking": {
+        "message": "Spårning"
+    },
+    "Appearance": {
+        "message": "Utseende"
+    },
+    "Apply_compatibility_options_to_required_script_too": {
+        "message": "Använd kompatibilitetsinställningarna även för skript som laddas med @require"
+    },
+    "Apply_this_action_to_the_selected_scripts": {
+        "message": "Tillämpa på alla markerade skript"
+    },
+    "Apply_update": {
+        "message": "Installera uppdateringen"
+    },
+    "Are_you_sure_that_you_don_t_want_to_be_notified_of_updates_": {
+        "message": "När webbläsaren uppdaterar Tampermonkey startas tillägget om. Skript som körs just då kan sluta fungera.\n\nÄr du säker på att du vill avstå från aviseringar om uppdateringar?"
+    },
+    "Are_you_unsure_about_what__sandbox_value_to_use_": {
+        "description": "A question asked by the service bot",
+        "message": "Är du osäker på vilket värde du ska ange för @sandbox?"
+    },
+    "Ask_if_unknown": {
+        "message": "Fråga i okända fall"
+    },
+    "At_least_one_new_connect_statement_was_added_": {
+        "message": "Minst ett @connect-direktiv har lagts till."
+    },
+    "At_least_one_of_the_include_match_or_exclude_statements_was_changed_": {
+        "message": "Minst ett av direktiven @include, @match eller @exclude har ändrats."
+    },
+    "Attention_Can_not_display_all_excludes_": {
+        "message": "Listan över undantag har kortats.\nKontrollera den manuellt!"
+    },
+    "Attention_Can_not_display_all_includes_": {
+        "message": "Listan över inkluderingsregler har kortats.\nKontrollera den manuellt!"
+    },
+    "Author": {
+        "message": "Upphovsperson"
+    },
+    "Auto": {
+        "message": "Automatiskt"
+    },
+    "Auto_Indent_all": {
+        "message": "Justera indraget automatiskt på alla rader"
+    },
+    "Auto_reload_on_script_enabled": {
+        "message": "Läs in sidor på nytt automatiskt"
+    },
+    "Auto_reload_on_script_enabled_desc": {
+        "message": "Läs in berörda sidor på nytt när ett skript aktiveras eller inaktiveras"
+    },
+    "Auto_syntax_check_max_length": {
+        "message": "Största skriptstorlek för automatisk syntaxkontroll"
+    },
+    "Auto_syntax_check_on_typing": {
+        "message": "Kontrollera syntaxen automatiskt medan du skriver"
+    },
+    "Autocomplete": {
+        "message": "Automatisk komplettering"
+    },
+    "Automatic_installation": {
+        "message": "Automatisk installation"
+    },
+    "Automatically_added_user_includes_for_compatibility_reasons_": {
+        "message": "Vissa användardefinierade inkluderingsregler har lagts till automatiskt av kompatibilitetsskäl."
+    },
+    "Back_or_close": {
+        "message": "Gå tillbaka eller stäng"
+    },
+    "Beginner": {
+        "message": "Nybörjare"
+    },
+    "BlackCheck": {
+        "message": "BlackCheck"
+    },
+    "Blacklist": {
+        "message": "Spärrlista"
+    },
+    "Blacklist_0domain0": {
+        "message": "Kör inte på $domain$",
+        "placeholders": {
+            "domain": {
+                "content": "$1"
+            }
+        }
+    },
+    "Blacklist_Severity": {
+        "message": "Lägsta allvarlighetsgrad för blockering"
+    },
+    "Blacklisted_Pages": {
+        "message": "Spärrade sidor"
+    },
+    "Bookmarks": {
+        "message": "Bokmärken"
+    },
+    "Both": {
+        "message": "Båda"
+    },
+    "Browser_API": {
+        "message": "Webbläsarens API"
+    },
+    "Browser_API_Downloads": {
+        "message": "Hämtningar via webbläsarens API"
+    },
+    "Browser_Sync": {
+        "message": "Webbläsarens synkronisering"
+    },
+    "CONFLICT__This_script_was_modified_0t0_seconds_ago_": {
+        "message": "KONFLIKT:\nSkriptet ändrades i en annan flik för $t$ s sedan!",
+        "placeholders": {
+            "t": {
+                "content": "$1"
+            }
+        }
+    },
+    "Cancel": {
+        "message": "Avbryt"
+    },
+    "Casual": {
+        "message": "Vardagsanvändare"
+    },
+    "Center_Cursor": {
+        "message": "Centrera markören"
+    },
+    "Changelog": {
+        "message": "Ändringslogg"
+    },
+    "Changes": {
+        "message": "Ändringar"
+    },
+    "Changes_the_number_of_visible_config_options": {
+        "message": "Bestämmer hur många inställningar som visas"
+    },
+    "Check_disabled_scripts": {
+        "message": "Uppdatera inaktiverade skript"
+    },
+    "Check_for_Updates": {
+        "message": "Sök efter uppdateringar"
+    },
+    "Check_for_userscripts_updates": {
+        "message": "Sök efter uppdateringar för användarskript"
+    },
+    "Check_interval": {
+        "message": "Kontrollintervall"
+    },
+    "Check_only_scripts_up_to_this_size_automatically_": {
+        "message": "Kontrollera bara skript upp till den här storleken automatiskt."
+    },
+    "Classic": {
+        "message": "Klassisk"
+    },
+    "Clean_after_session": {
+        "message": "Töm efter sessionen"
+    },
+    "Clear_All": {
+        "message": "Rensa allt"
+    },
+    "Click_here_to_allow_TM_to_access_the_following_hosts_0hostlist0": {
+        "message": "Klicka på OK för att ge Tampermonkey åtkomst till följande värdar:\n\n$hostlist$",
+        "placeholders": {
+            "hostlist": {
+                "content": "$1"
+            }
+        }
+    },
+    "Click_here_to_allow_TM_to_make_use_of_a_proxy": {
+        "message": "Klicka på OK för att tillåta Tampermonkey att använda en proxyserver."
+    },
+    "Click_here_to_allow_TM_to_start_downloads": {
+        "message": "Klicka på OK för att tillåta Tampermonkey att starta hämtningar direkt."
+    },
+    "Click_here_to_install_it_": {
+        "message": "Klicka här för att installera."
+    },
+    "Click_here_to_move_this_script": {
+        "message": "Klicka här för att flytta skriptet"
+    },
+    "Click_here_to_see_the_recent_changes": {
+        "message": "Klicka här för att se de senaste ändringarna"
+    },
+    "Close": {
+        "message": "Stäng"
+    },
+    "Closing_Bracket": {
+        "message": "Avslutande parentes"
+    },
+    "Cloud": {
+        "message": "Moln"
+    },
+    "Columns": {
+        "message": "Kolumner"
+    },
+    "Comment": {
+        "message": "Kommentera"
+    },
+    "Config_Mode": {
+        "message": "Inställningsläge"
+    },
+    "Configures_which_sandbox_values_are_valid": {
+        "message": "Anger vilka värden som är giltiga för @sandbox"
+    },
+    "Content_Script": {
+        "message": "Innehållsskript"
+    },
+    "Content_Script_API": {
+        "message": "API för innehållsskript"
+    },
+    "Context_Menu": {
+        "message": "Snabbmeny"
+    },
+    "Controls_how_deleted_scripts_are_handled__0enabled0_moves_scripts_to_a_virtual_trash__0disabled0_permanently_deletes_scripts__0cleanAfterSession0_automatically_deletes_all_on_session_end_": {
+        "message": "Styr hur borttagna skript hanteras. Med ”$enabled$” flyttas skripten till en papperskorg där de kan återställas. Med ”$disabled$” raderas de permanent efter bekräftelse. Med ”$cleanAfterSession$” töms papperskorgen automatiskt när webbläsarsessionen avslutas.",
+        "placeholders": {
+            "enabled": {
+                "content": "$1"
+            },
+            "disabled": {
+                "content": "$2"
+            },
+            "cleanAfterSession": {
+                "content": "$3"
+            }
+        }
+    },
+    "Convert_CDATA_sections_into_a_chrome_compatible_format": {
+        "message": "Konvertera CDATA-avsnitt till ett format som webbläsaren stöder"
+    },
+    "Copy": {
+        "message": "Kopiera"
+    },
+    "Cross_Origin_Request_Permission": {
+        "message": "Behörighet att skicka förfrågningar till andra ursprung"
+    },
+    "Current_Version": {
+        "message": "Aktuell version"
+    },
+    "Cursor": {
+        "message": "Markör"
+    },
+    "Custom_CSS": {
+        "message": "Egen CSS"
+    },
+    "Custom_Linter_Config": {
+        "message": "Egna inställningar för kodgranskaren"
+    },
+    "Cut": {
+        "message": "Klipp ut"
+    },
+    "DOM_mode_is_unsecure__Scripts_can_install_new_scripts_": {
+        "message": "Sandlådeläget ”DOM” är osäkert. Användarskript som körs har nästan samma behörigheter som tillägget och kan till och med ändra och installera nya användarskript."
+    },
+    "Dashboard": {
+        "message": "Instrumentpanel"
+    },
+    "Debug": {
+        "message": "Felsökning"
+    },
+    "Debug_scripts": {
+        "message": "Felsök skript"
+    },
+    "Decoding": {
+        "message": "Avkodar…"
+    },
+    "Default": {
+        "message": "Standard"
+    },
+    "Default_Dark": {
+        "message": "Standard – mörkt"
+    },
+    "Default_Darker": {
+        "message": "Standard – mörkare"
+    },
+    "Default_Light": {
+        "message": "Standard – ljust"
+    },
+    "Delete": {
+        "message": "Ta bort"
+    },
+    "Delete_Line": {
+        "message": "Ta bort raden"
+    },
+    "Delete_Line_Left": {
+        "message": "Ta bort till radens början"
+    },
+    "Delete_Line_Right": {
+        "message": "Ta bort till radens slut"
+    },
+    "Delete_all": {
+        "message": "Ta bort alla"
+    },
+    "Delete_to_Next_Word_Boundary": {
+        "message": "Ta bort till nästa ordgräns"
+    },
+    "Delete_to_Previous_Word_Boundary": {
+        "message": "Ta bort till föregående ordgräns"
+    },
+    "Delete_to_Sublime_Mark": {
+        "message": "Ta bort fram till Sublime-märket"
+    },
+    "Deleted_on": {
+        "message": "Borttaget den"
+    },
+    "Description": {
+        "message": "Beskrivning"
+    },
+    "Destination_URL": {
+        "message": "Måladress"
+    },
+    "Destination_domain": {
+        "message": "Måldomän"
+    },
+    "Details": {
+        "message": "Detaljer"
+    },
+    "Developer": {
+        "message": "Utvecklare"
+    },
+    "Developer_Mode": {
+        "message": "Utvecklarläge"
+    },
+    "Disable": {
+        "message": "Inaktivera"
+    },
+    "Disable_Updates": {
+        "message": "Inaktivera uppdateringar"
+    },
+    "Disable_all_remaining_scripts_of_this_tag": {
+        "message": "Klicka för att inaktivera alla återstående skript med den här taggen"
+    },
+    "Disable_all_scripts_of_this_tag": {
+        "message": "Klicka för att inaktivera alla skript med den här taggen"
+    },
+    "Disabled": {
+        "message": "Inaktiverat"
+    },
+    "Do_you_need_help_finding_Tampermonkey_s_console_output_": {
+        "description": "A question asked by the service bot",
+        "message": "Behöver du hjälp att hitta Tampermonkeys meddelanden i konsolen?"
+    },
+    "Do_you_need_help_installing_new_scripts_to_Tampermonkey_": {
+        "description": "A question asked by the service bot",
+        "message": "Behöver du hjälp att installera nya skript i Tampermonkey?"
+    },
+    "Do_you_need_help_syncing_all_your_installed_scripts_to_another_browser_": {
+        "description": "A question asked by the service bot",
+        "message": "Behöver du hjälp att synkronisera alla dina installerade skript med en annan webbläsare?"
+    },
+    "Do_you_need_help_viewing_and_editing_values_stored_by_a_userscript_": {
+        "description": "A question asked by the service bot",
+        "message": "Behöver du hjälp att se och redigera värden som ett användarskript har sparat?"
+    },
+    "Do_you_need_help_working_with_Tampermonkey_": {
+        "description": "A question asked by the service bot",
+        "message": "Behöver du hjälp att använda Tampermonkey?"
+    },
+    "Do_you_really_want_to_store_fixed_code_": {
+        "message": "Alternativet ”$option$” är aktiverat!\n\nVill du verkligen spara den korrigerade källkoden?",
+        "placeholders": {
+            "option": {
+                "content": "$1"
+            }
+        }
+    },
+    "Do_you_want_to_know_how_to_allow_Tampermonkey_access_to_local_file_URIs_": {
+        "description": "A question asked by the service bot",
+        "message": "Vill du veta hur du ger Tampermonkey åtkomst till lokala filadresser?"
+    },
+    "Do_you_want_to_use_an_external_editor_to_edit_your_scripts__nWould_you_like_to_know_how_to_set_this_up_": {
+        "description": "A question asked by the service bot",
+        "message": "Vill du redigera dina skript i en extern redigerare?\nVill du veta hur du ställer in det?"
+    },
+    "Document_End": {
+        "message": "Vid dokumentets slut"
+    },
+    "Document_Start": {
+        "message": "Vid dokumentets början"
+    },
+    "Does_not_run_in_incognito_tabs": {
+        "message": "Körs inte i inkognitoflikar"
+    },
+    "Does_not_run_in_normal_tabs": {
+        "message": "Körs inte i vanliga flikar"
+    },
+    "Dont_ask_again": {
+        "message": "Fråga inte igen"
+    },
+    "Dont_ask_me_for_simple_script_updates": {
+        "message": "Fråga inte vid enkla skriptuppdateringar"
+    },
+    "Downgrade": {
+        "message": "Nedgradera"
+    },
+    "Download_Mode": {
+        "message": "Hämtningsläge"
+    },
+    "Downloaded_from_0url0": {
+        "message": "Hämtat från: $url$",
+        "placeholders": {
+            "url": {
+                "content": "$1"
+            }
+        }
+    },
+    "Downloads": {
+        "message": "Hämtningar"
+    },
+    "Dropbox": {
+        "message": "Dropbox"
+    },
+    "DuckDuckGo": {
+        "message": "DuckDuckGo"
+    },
+    "Duplicate_Lines": {
+        "message": "Duplicera rader"
+    },
+    "Edit": {
+        "message": "Redigera"
+    },
+    "Editor": {
+        "message": "Redigerare"
+    },
+    "Editor_reset": {
+        "message": "Förkasta ändringar"
+    },
+    "Emacs": {
+        "message": "Emacs"
+    },
+    "Enable": {
+        "message": "Aktivera"
+    },
+    "Enable_Editor": {
+        "message": "Aktivera den utökade redigeraren"
+    },
+    "Enable_Script_Sync": {
+        "message": "Aktivera synkronisering av användarskript"
+    },
+    "Enable_Tags": {
+        "message": "Aktivera taggar"
+    },
+    "Enable_all_scripts_of_this_tag": {
+        "message": "Klicka för att aktivera alla skript med den här taggen"
+    },
+    "Enable_autoSave": {
+        "message": "Spara innehållet när redigeraren förlorar fokus"
+    },
+    "Enable_context_menu": {
+        "message": "Aktivera snabbmenyn"
+    },
+    "Enable_easySave": {
+        "message": "Hoppa över bekräftelsen när ändringar sparas"
+    },
+    "Enable_this_option_to_automatically_check_the_code_on_typing_": {
+        "message": "Aktivera det här alternativet för att kontrollera koden automatiskt medan du skriver."
+    },
+    "Enabled": {
+        "message": "Aktiverat"
+    },
+    "Enabling_this_makes_it_easy_for_scripts_to_leak_it_s_granted_powers_to_the_page_Therefore__off__is_the_safest_option_": {
+        "message": "Om du aktiverar det här alternativet kan användarskript lätt råka ge webbsidan tillgång till sina behörigheter. Det säkraste valet är därför ”$off$”, men det kan leda till kompatibilitetsproblem.",
+        "placeholders": {
+            "off": {
+                "content": "$1"
+            }
+        }
+    },
+    "Enforce": {
+        "message": "Framtvinga"
+    },
+    "Enter_the_new_rule": {
+        "message": "Ange en ny regel"
+    },
+    "Error": {
+        "message": "Fel"
+    },
+    "Every_12_Hour": {
+        "message": "Var tolfte timme"
+    },
+    "Every_6_Hours": {
+        "message": "Var sjätte timme"
+    },
+    "Every_Day": {
+        "message": "Varje dag"
+    },
+    "Every_Hour": {
+        "message": "Varje timme"
+    },
+    "Every_Month": {
+        "message": "Varje månad"
+    },
+    "Every_Week": {
+        "message": "Varje vecka"
+    },
+    "Exclude_0domain0": {
+        "message": "Undanta $domain$",
+        "placeholders": {
+            "domain": {
+                "content": "$1"
+            }
+        }
+    },
+    "Exclude_s__": {
+        "message": "Undantagsregler"
+    },
+    "Execute_now": {
+        "message": "Kör nu"
+    },
+    "Experimental": {
+        "message": "Experimentellt"
+    },
+    "Export": {
+        "message": "Exportera"
+    },
+    "Export_script_0name0_0uuid0": {
+        "message": "Exportera skriptet ”$name$” ($uuid$)",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            },
+            "uuid": {
+                "content": "$2"
+            }
+        }
+    },
+    "Export_script_meta_data_of_0name0": {
+        "message": "Exportera metadata för skriptet ”$name$” ($uuid$)",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            },
+            "uuid": {
+                "content": "$2"
+            }
+        }
+    },
+    "Export_script_source_of_0name0": {
+        "message": "Exportera källkoden för skriptet ”$name$” ($uuid$)",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            },
+            "uuid": {
+                "content": "$2"
+            }
+        }
+    },
+    "Externals": {
+        "message": "Externa resurser"
+    },
+    "Factory_Reset": {
+        "message": "Återställ till fabriksinställningarna"
+    },
+    "Fast": {
+        "message": "Snabb"
+    },
+    "Favicon_Service": {
+        "message": "Tjänst för webbplatsikoner"
+    },
+    "Features": {
+        "message": "Funktioner"
+    },
+    "File": {
+        "message": "Fil"
+    },
+    "Filter_by": {
+        "message": "Filtrera efter"
+    },
+    "Find": {
+        "message": "Sök"
+    },
+    "Find_All_Under": {
+        "message": "Sök alla förekomster av texten vid markören"
+    },
+    "Find_Next": {
+        "message": "Sök nästa"
+    },
+    "Find_Previous": {
+        "message": "Sök föregående"
+    },
+    "Find_Under": {
+        "message": "Sök nästa förekomst av texten vid markören"
+    },
+    "Find_Under_Previous": {
+        "message": "Sök föregående förekomst av texten vid markören"
+    },
+    "Find_incremental": {
+        "message": "Sök medan du skriver"
+    },
+    "Find_incremental_reverse": {
+        "message": "Sök bakåt medan du skriver"
+    },
+    "Fix_wrappedJSObject_property_access": {
+        "message": "Korrigera åtkomsten till egenskaper för wrappedJSObject"
+    },
+    "Focus_tab": {
+        "message": "Växla till källfliken"
+    },
+    "Fold": {
+        "message": "Fäll ihop"
+    },
+    "Fold_All": {
+        "message": "Fäll ihop alla"
+    },
+    "Folding": {
+        "message": "Kodvikning"
+    },
+    "Font_Size": {
+        "message": "Teckenstorlek"
+    },
+    "Forbid_once": {
+        "message": "Neka den här gången"
+    },
+    "Force_DOM": {
+        "message": "Tvinga fram DOM-läget"
+    },
+    "Force_JavaScript": {
+        "message": "Tvinga fram JavaScript-läget"
+    },
+    "Force_Raw": {
+        "message": "Tvinga fram råläget"
+    },
+    "Found_0count0_available_scripts": {
+        "message": "Hittade $count$ tillgängliga skript",
+        "placeholders": {
+            "count": {
+                "content": "$1"
+            }
+        }
+    },
+    "Full_reset": {
+        "message": "Återställ till fabriksinställningarna"
+    },
+    "GM_compat_options_": {
+        "message": "Kompatibilitetsalternativ för Greasemonkey och Firefox"
+    },
+    "General": {
+        "message": "Allmänt"
+    },
+    "Get_new_scripts___": {
+        "message": "Hitta nya skript…"
+    },
+    "Get_some_scripts___": {
+        "message": "Hämta skript…"
+    },
+    "Global_Settings": {
+        "message": "Globala inställningar"
+    },
+    "Global_settings_import": {
+        "message": "Import av globala inställningar"
+    },
+    "GoTo": {
+        "message": "Gå till"
+    },
+    "Google": {
+        "message": "Google"
+    },
+    "Google_Drive": {
+        "message": "Google Drive"
+    },
+    "Grant_all": {
+        "message": "Bevilja alla"
+    },
+    "Grant_selected": {
+        "message": "Bevilja valda"
+    },
+    "Group_Left": {
+        "message": "Gå en teckengrupp åt vänster"
+    },
+    "Group_Right": {
+        "message": "Gå en teckengrupp åt höger"
+    },
+    "Help": {
+        "message": "Hjälp"
+    },
+    "Hide_disabled_scripts": {
+        "message": "Dölj inaktiverade skript"
+    },
+    "Hide_notification_after": {
+        "message": "Dölj aviseringen efter"
+    },
+    "Highlight_selection_matches": {
+        "message": "Markera förekomster av den markerade texten"
+    },
+    "Highlight_trailing_whitespace": {
+        "message": "Markera avslutande blanktecken"
+    },
+    "Homepage": {
+        "message": "Hemsida"
+    },
+    "Host_permissions_denied_by_user_": {
+        "message": "Du har nekat åtkomst till följande webbplatser:"
+    },
+    "I_contributed_already": {
+        "message": "Jag har redan bidragit"
+    },
+    "I_dont_want_to_contribute": {
+        "message": "Jag vill inte bidra"
+    },
+    "Icon_badge_color": {
+        "message": "Bakgrundsfärg för ikonmärket"
+    },
+    "Icon_badge_info": {
+        "message": "Information på ikonmärket"
+    },
+    "Icon_badge_text_color": {
+        "message": "Textfärg för ikonmärket"
+    },
+    "Import": {
+        "message": "Importera"
+    },
+    "Import_from_URL": {
+        "message": "Importera från webbadress"
+    },
+    "Import_from_file": {
+        "message": "Importera från fil"
+    },
+    "Import_remote_script_0uuid0": {
+        "message": "Importera fjärrskript ($uuid$)",
+        "placeholders": {
+            "uuid": {
+                "content": "$1"
+            }
+        }
+    },
+    "Imported": {
+        "message": "Importerat"
+    },
+    "In_order_to_search_for_userscripts__0on_action_menu0__and__0icon_badge_number0__automatically_transfer_the_tab_s_url_to_the_search_website__0on_click0_opens_the_search_page_on_click_Please_click_at_this_icon_to_open_the_privacy_policy_": {
+        "message": "I läget ”$icon_badge_number$” skickas flikens webbadress automatiskt\ntill sökwebbplatsen och används som sökterm.\n\nI läget ”$on_action_menu$” används webbadressen för en sökning först\nnär du öppnar åtgärdsmenyn.\n\nI läget ”$on_click$” öppnas sökwebbplatsen först när du klickar på alternativet i åtgärdsmenyn.\n\nKlicka här för att läsa sökwebbplatsens integritetspolicy.",
+        "placeholders": {
+            "icon_badge_number": {
+                "content": "$1"
+            },
+            "on_action_menu": {
+                "content": "$2"
+            },
+            "on_click": {
+                "content": "$3"
+            }
+        }
+    },
+    "Include_TM_settings": {
+        "message": "Ta med Tampermonkeys inställningar"
+    },
+    "Include_s__": {
+        "message": "Inkluderingsregler"
+    },
+    "Include_script_externals": {
+        "message": "Ta med externa skriptresurser"
+    },
+    "Include_script_storage": {
+        "message": "Ta med data som skripten har lagrat"
+    },
+    "Includes_Excludes": {
+        "message": "Inkluderings- och undantagsregler"
+    },
+    "Incognito_tabs": {
+        "message": "Inkognitoflikar"
+    },
+    "Incremental_Find": {
+        "message": "Sökning medan du skriver"
+    },
+    "Indent": {
+        "message": "Gör indrag"
+    },
+    "Indent_Less": {
+        "message": "Minska indrag"
+    },
+    "Indent_More": {
+        "message": "Öka indrag"
+    },
+    "Indent_with": {
+        "message": "Gör indrag med"
+    },
+    "Indentation_Width": {
+        "message": "Indragsbredd"
+    },
+    "Info": {
+        "message": "Information"
+    },
+    "Inject_Mode": {
+        "message": "Läge för skriptinjektion"
+    },
+    "Insert_Line_After": {
+        "message": "Infoga en rad efter"
+    },
+    "Insert_Line_Before": {
+        "message": "Infoga en rad före"
+    },
+    "Insert_constructor": {
+        "message": "Infoga konstruktor"
+    },
+    "Install": {
+        "message": "Installera"
+    },
+    "Install_this_script": {
+        "message": "Installera skriptet"
+    },
+    "Installed_Version_": {
+        "message": "Installerad version"
+    },
+    "Installed_userscripts": {
+        "message": "Installerade användarskript"
+    },
+    "Instant": {
+        "message": "Omedelbart"
+    },
+    "Invalid_UserScript__Sry_": {
+        "message": "Ogiltigt användarskript!"
+    },
+    "Invalid_UserScript_name__Sry_": {
+        "message": "Ogiltigt namn på användarskriptet!"
+    },
+    "Invert": {
+        "message": "Invertera"
+    },
+    "JavaScript_and_DOM": {
+        "message": "JavaScript och DOM"
+    },
+    "Join_Lines": {
+        "message": "Slå ihop rader"
+    },
+    "Jump_to_line": {
+        "message": "Gå till rad"
+    },
+    "Just_another_service_provided_by_your_friendly_script_updater_": {
+        "message": "Ännu en liten tjänst från din hjälpsamma skriptuppdaterare"
+    },
+    "Key_Mapping": {
+        "message": "Tangentbindningar"
+    },
+    "Language": {
+        "message": "Språk"
+    },
+    "Last_updated": {
+        "message": "Senast uppdaterat"
+    },
+    "Layout": {
+        "message": "Layout"
+    },
+    "Learn_more": {
+        "message": "Läs mer"
+    },
+    "Legacy": {
+        "message": "Äldre"
+    },
+    "Limited_runtime_host_permissions_might_break_some_Tampermonkey_features_": {
+        "message": "Om webbläsaren begränsar åtkomsten till webbplatser när Tampermonkey körs kan funktioner som skriptuppdateringar och GM_xmlhttpRequest sluta fungera!"
+    },
+    "Line_Case_Insensitive": {
+        "message": "Rad utan hänsyn till skiftläge"
+    },
+    "Line_Down": {
+        "message": "En rad nedåt"
+    },
+    "Line_Up": {
+        "message": "En rad uppåt"
+    },
+    "Line_break": {
+        "message": "Automatisk radbrytning"
+    },
+    "Lines": {
+        "message": "Rader"
+    },
+    "Lines_Menu": {
+        "message": "Rader"
+    },
+    "Loading": {
+        "message": "Läser in…"
+    },
+    "LogLevel": {
+        "message": "Loggningsnivå"
+    },
+    "Login": {
+        "message": "Logga in"
+    },
+    "Lookup_remote_script_0uuid0": {
+        "message": "Sök efter fjärrskript ($uuid$)",
+        "placeholders": {
+            "uuid": {
+                "content": "$1"
+            }
+        }
+    },
+    "Lookup_remote_script_list": {
+        "message": "Hämta listan över fjärrskript"
+    },
+    "Lower_Case": {
+        "message": "Gemener"
+    },
+    "MIME_Type": {
+        "message": "MIME-typ"
+    },
+    "Malicious_scripts_can_violate_your_privacy_": {
+        "message": "Skadliga skript kan kränka din integritet och agera i ditt namn!\nInstallera bara skript från källor som du litar på."
+    },
+    "Manual_Script_Blacklist": {
+        "message": "Manuell spärrlista för användarskript och @require"
+    },
+    "Matching_URL": {
+        "message": "Matchande webbadress"
+    },
+    "Modify": {
+        "message": "Ändra"
+    },
+    "Modifying_a_script_will_disable_automatic_script_updates_": {
+        "message": "Om du ändrar ett skript stängs automatiska uppdateringar av för det!"
+    },
+    "Move_Line_Down": {
+        "message": "Flytta raden nedåt"
+    },
+    "Move_Line_Up": {
+        "message": "Flytta raden uppåt"
+    },
+    "Name": {
+        "message": "Namn"
+    },
+    "Native": {
+        "message": "Inbyggt"
+    },
+    "Never": {
+        "message": "Aldrig"
+    },
+    "New_Tag": {
+        "message": "Ny tagg"
+    },
+    "New_Version": {
+        "message": "Ny version"
+    },
+    "New_script_template_": {
+        "message": "Mall för nya användarskript"
+    },
+    "New_userscript": {
+        "message": "<Nytt användarskript>"
+    },
+    "Next_Bookmark": {
+        "message": "Nästa bokmärke"
+    },
+    "Next_Problem": {
+        "message": "Nästa problem"
+    },
+    "Next_tab": {
+        "message": "Nästa flik"
+    },
+    "Next_theme": {
+        "message": "Nästa tema"
+    },
+    "No": {
+        "message": "Nej"
+    },
+    "No_available_scripts": {
+        "message": "Inga skript tillgängliga"
+    },
+    "No_backups_found": {
+        "message": "Inga säkerhetskopior hittades"
+    },
+    "No_entry_found": {
+        "message": "Ingen post hittades"
+    },
+    "No_frames": {
+        "message": "Kör bara i den översta ramen"
+    },
+    "No_previously_denied_runtime_host_permissions_found": {
+        "message": "Inga tidigare nekade värdbehörigheter vid körning"
+    },
+    "No_script_is_installed": {
+        "message": "Inget skript är installerat"
+    },
+    "No_script_is_running": {
+        "message": "Inget skript körs"
+    },
+    "No_syntax_errors_were_found_": {
+        "message": "Inga syntaxfel hittades."
+    },
+    "No_text": {
+        "message": "Ingen text"
+    },
+    "No_update_found__sry_": {
+        "message": "Tyvärr hittades ingen uppdatering!"
+    },
+    "Normal": {
+        "message": "Normal"
+    },
+    "Normal_tabs": {
+        "message": "Vanliga flikar"
+    },
+    "Note": {
+        "message": "Anmärkning"
+    },
+    "Novice": {
+        "message": "Novis"
+    },
+    "Off": {
+        "message": "Av"
+    },
+    "Ok": {
+        "message": "OK"
+    },
+    "On": {
+        "message": "På"
+    },
+    "On_Action_Menu": {
+        "message": "När åtgärdsmenyn öppnas"
+    },
+    "On_Click": {
+        "message": "Vid klick"
+    },
+    "OneDrive": {
+        "message": "OneDrive"
+    },
+    "One_error_or_hint_was_found_": {
+        "message": "Ett fel eller tips hittades."
+    },
+    "One_of_your_scripts_is_blacklisted__Would_you_like_to_know_why_": {
+        "description": "A question asked by the service bot",
+        "message": "Ett av dina skript finns på spärrlistan. Vill du veta varför?"
+    },
+    "One_or_more_compatibility_options_are_set": {
+        "message": "Ett eller flera kompatibilitetsalternativ är aktiverade. Du bör kontrollera dem."
+    },
+    "Only_Manual": {
+        "message": "Endast manuellt"
+    },
+    "Only_files_with_these_extensions_can_be_saved_to_the_harddisk_Be_careful_to_not_allow_file_extensions_that_represent_executables_at_your_operating_system_": {
+        "message": "Bara filer med dessa filändelser kan sparas på disken.\nSe till att du inte tillåter filändelser för körbara filer på ditt operativsystem!"
+    },
+    "Open": {
+        "description": "A button to open a file",
+        "message": "Öppna"
+    },
+    "Open_changelog": {
+        "message": "Öppna ändringsloggen"
+    },
+    "Operation_completed_successfully": {
+        "message": "Åtgärden slutfördes"
+    },
+    "Original_domain_whitelist": {
+        "message": "Ursprunglig lista över tillåtna domäner"
+    },
+    "Original_excludes": {
+        "message": "Ursprungliga undantagsregler"
+    },
+    "Original_includes": {
+        "message": "Ursprungliga inkluderingsregler"
+    },
+    "Original_matches": {
+        "message": "Ursprungliga matchningsregler"
+    },
+    "Overwrite": {
+        "message": "Skriv över"
+    },
+    "Page_Filter_Mode": {
+        "message": "Filtreringsläge för sidor"
+    },
+    "Partially_restricted_by_settings": {
+        "message": "Delvis begränsat av inställningarna"
+    },
+    "Password": {
+        "message": "Lösenord"
+    },
+    "Paste": {
+        "message": "Klistra in"
+    },
+    "Permanent": {
+        "message": "Permanent"
+    },
+    "Please_check_the_0editor0_documentation_for_more_details_": {
+        "message": "Mer information finns i dokumentationen för $editor$.",
+        "placeholders": {
+            "editor": {
+                "content": "$1"
+            }
+        }
+    },
+    "Please_consider_a_contribution": {
+        "message": "Ge ett ekonomiskt bidrag"
+    },
+    "Please_enable_anonymous_statistics_and_help_to_improve_this_extension_": {
+        "message": "Aktivera anonym statistik och hjälp oss att förbättra tillägget. Vi samlar bara in tekniska uppgifter och information om hur tillägget används. Klicka här för att läsa mer om vilka uppgifter vi samlar in."
+    },
+    "Please_enable_the_allow_userscripts_extension_setting_": {
+        "message": "Aktivera tilläggsinställningen `Tillåt användarskript`. Klicka här för att se hur du gör."
+    },
+    "Please_select_a_file": {
+        "message": "Välj en fil"
+    },
+    "Please_wait___": {
+        "message": "Vänta…"
+    },
+    "Position": {
+        "description": "Script table header",
+        "message": "#"
+    },
+    "Position_": {
+        "message": "Position"
+    },
+    "Press_ctrl_to_toggle_all_checkboxes": {
+        "message": "Tryck på Ctrl/Cmd för att växla markeringen i alla kryssrutor"
+    },
+    "Prev_Bookmark": {
+        "message": "Föregående bokmärke"
+    },
+    "Prev_Problem": {
+        "message": "Föregående problem"
+    },
+    "Previous_tab": {
+        "message": "Föregående flik"
+    },
+    "Process_with_Chrome": {
+        "message": "Låt webbläsaren hantera detta"
+    },
+    "Proxy_Permission": {
+        "message": "Proxybehörighet"
+    },
+    "Raw_and_JavaScript": {
+        "message": "Råläge och JavaScript"
+    },
+    "Really_delete_0name0__": {
+        "message": "Vill du verkligen ta bort ”$name$”?",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "Really_delete_all_userscripts_": {
+        "message": "Vill du verkligen ta bort alla användarskript permanent?"
+    },
+    "Really_delete_the_selected_items_": {
+        "message": "Vill du verkligen ta bort alla markerade objekt?"
+    },
+    "Really_factory_reset_the_selected_items_": {
+        "message": "Vill du verkligen återställa alla markerade objekt till fabriksinställningarna?"
+    },
+    "Really_factory_reset_this_script_": {
+        "message": "Vill du verkligen återställa det här skriptet till fabriksinställningarna?"
+    },
+    "Really_reset_all_changes_": {
+        "message": "Vill du verkligen förkasta ändringarna?"
+    },
+    "Really_restore_all_userscripts_": {
+        "message": "Vill du verkligen återställa alla användarskript?"
+    },
+    "Recent_Sync_Log": {
+        "message": "Logg över de senaste synkroniseringarna"
+    },
+    "Redo": {
+        "message": "Gör om"
+    },
+    "Reindent_on_typing": {
+        "message": "Justera indraget medan du skriver"
+    },
+    "Reinstall": {
+        "message": "Installera om"
+    },
+    "Reload": {
+        "message": "Läs in igen"
+    },
+    "Remind_me_later": {
+        "message": "Påminn mig senare"
+    },
+    "Remove": {
+        "message": "Ta bort"
+    },
+    "Remove_Tag": {
+        "message": "Ta bort tagg"
+    },
+    "Remove__possibly_unsecure_": {
+        "message": "Ta bort helt (kan vara osäkert)"
+    },
+    "Remove_local_script_0name0_0uuid0": {
+        "message": "Ta bort det lokala skriptet ”$name$” ($uuid$)",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            },
+            "uuid": {
+                "content": "$2"
+            }
+        }
+    },
+    "Remove_remote_script_0name0_0uuid0": {
+        "message": "Ta bort skriptet ”$name$” ($uuid$) från servern",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            },
+            "uuid": {
+                "content": "$2"
+            }
+        }
+    },
+    "Replace": {
+        "message": "Ersätt"
+    },
+    "Replace_": {
+        "message": "Ersätt?"
+    },
+    "Replace_All": {
+        "message": "Ersätt alla"
+    },
+    "Replace_all_with": {
+        "message": "Ersätt alla"
+    },
+    "Replace_for_each_statements": {
+        "message": "Ersätt ”for each”-satser"
+    },
+    "Replace_with": {
+        "message": "Ersätt med"
+    },
+    "Report_a_bug": {
+        "message": "Rapportera ett fel"
+    },
+    "Report_an_issue_to_the_script_hoster_": {
+        "message": "Anmäl missbruk.\n(Ett användarkonto kan krävas)"
+    },
+    "Requested_Host_Permissions": {
+        "message": "Begärda värdbehörigheter"
+    },
+    "Requires": {
+        "message": "Kräver"
+    },
+    "Reset_Section": {
+        "message": "Återställ"
+    },
+    "Reset_list": {
+        "message": "Återställ listan"
+    },
+    "Resources": {
+        "message": "Resurser"
+    },
+    "Restart_Tampermonkey": {
+        "message": "Starta om Tampermonkey"
+    },
+    "Restore": {
+        "message": "Återställ"
+    },
+    "Restore_all": {
+        "message": "Återställ alla"
+    },
+    "Revoke_Access_Token": {
+        "message": "Återkalla åtkomsttoken"
+    },
+    "Run_at": {
+        "message": "Kör vid"
+    },
+    "Run_in": {
+        "message": "Kör i"
+    },
+    "Run_syntax_check": {
+        "message": "Kontrollera syntaxen"
+    },
+    "Running_scripts": {
+        "message": "Skriptinstanser som körs"
+    },
+    "Runtime_Host_Permissions": {
+        "message": "Värdbehörigheter vid körning"
+    },
+    "Sandbox_Mode": {
+        "message": "Sandlådeläge"
+    },
+    "Save": {
+        "message": "Spara"
+    },
+    "Save_to_disk": {
+        "message": "Spara på disk"
+    },
+    "Scan_the_QR_code_to_use_Tampermonkey_on_your_phone_or_tablet_": {
+        "message": "Skanna QR-koden för att använda Tampermonkey på din telefon eller surfplatta."
+    },
+    "Script_0name0_is_slowing_down_some_page_loads_": {
+        "message": "Användarskriptet ”$name$” gör att dina sidor läses in långsammare",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "Script_Blacklist_Source": {
+        "message": "Källa för spärrlistan över användarskript"
+    },
+    "Script_Include_Mode": {
+        "message": "Läge för @include i användarskript"
+    },
+    "Script_Sync": {
+        "message": "Synkronisering av användarskript"
+    },
+    "Script_Tags": {
+        "message": "Skripttaggar"
+    },
+    "Script_URL_detection": {
+        "message": "Identifiering av webbadresser till användarskript"
+    },
+    "Script_Update": {
+        "message": "Uppdatering av användarskript"
+    },
+    "Script_authors_can_secure_external_resources_by_adding_a_SRI_hash_to_the_URL_": {
+        "message": "Skriptförfattare kan skydda externa resurser genom att lägga till en SRI-kontrollsumma i källans webbadress."
+    },
+    "Script_cookies_access": {
+        "message": "Ge skript åtkomst till kakor"
+    },
+    "Script_local_files_access": {
+        "message": "Ge skript åtkomst till lokala filer"
+    },
+    "Script_menu_commands": {
+        "message": "Menykommandon för användarskript"
+    },
+    "Script_name_0name0": {
+        "message": "Användarskriptets namn: $name$",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "Script_order": {
+        "message": "Ordning på användarskript"
+    },
+    "Scripts_activated_by_context_menu": {
+        "message": "Användarskript som använder @run-at context-menu"
+    },
+    "Search": {
+        "message": "Sök"
+    },
+    "Search_for": {
+        "message": "Sök efter"
+    },
+    "Search_for_userscripts_for_this_tab": {
+        "message": "Sök efter användarskript för den här sidan"
+    },
+    "Searching_for_userscripts_for_this_tab": {
+        "message": "Söker efter användarskript…"
+    },
+    "Security": {
+        "message": "Säkerhet"
+    },
+    "Select_All": {
+        "message": "Markera allt"
+    },
+    "Select_All_Occurrences": {
+        "message": "Markera alla förekomster"
+    },
+    "Select_Bookmarks": {
+        "message": "Markera bokmärken"
+    },
+    "Select_Line": {
+        "message": "Markera raden"
+    },
+    "Select_Next_Occurrence": {
+        "message": "Markera nästa förekomst"
+    },
+    "Select_Scope": {
+        "message": "Markera aktuellt kodblock"
+    },
+    "Select_between_Brackets": {
+        "message": "Markera texten mellan parenteserna"
+    },
+    "Select_to_Sublime_Mark": {
+        "message": "Markera fram till Sublime-märket"
+    },
+    "Selection": {
+        "message": "Markering"
+    },
+    "Server_And_Manual": {
+        "message": "Från servern och manuellt"
+    },
+    "Set_Sublime_Mark": {
+        "message": "Sätt Sublime-märket"
+    },
+    "Settings": {
+        "message": "Inställningar"
+    },
+    "Show_backups": {
+        "message": "Visa säkerhetskopior"
+    },
+    "Show_fixed_source": {
+        "message": "Visa den korrigerade källkoden"
+    },
+    "Show_notification": {
+        "message": "Visa avisering"
+    },
+    "Sites": {
+        "message": "Webbplatser"
+    },
+    "Size": {
+        "message": "Storlek"
+    },
+    "Skip_and_select_next_occurrence": {
+        "message": "Hoppa över och markera nästa förekomst"
+    },
+    "Skip_timeout__0seconds0_seconds_": {
+        "message": "Hoppa över väntetiden ($seconds$ s)",
+        "placeholders": {
+            "seconds": {
+                "content": "$1"
+            }
+        }
+    },
+    "Smart": {
+        "message": "Smart"
+    },
+    "Smart_Backspace": {
+        "message": "Smart backsteg"
+    },
+    "Some_URLs_are_restricted_by_a_setting_": {
+        "message": "Vissa webbadresser begränsas av en inställning!"
+    },
+    "Some_URLs_are_restricted_by_your_browser_or_a_setting_": {
+        "message": "Vissa webbadresser begränsas av webbläsaren eller av en inställning!"
+    },
+    "Some_scripts_might_be_blocked_by_the_javascript_settings_for_this_page_or_a_script_blocker_": {
+        "message": "Vissa skript kan blockeras av JavaScript-inställningarna för den här sidan eller av en skriptblockerare!"
+    },
+    "Sort": {
+        "message": "Sortera"
+    },
+    "Source": {
+        "message": "Källa"
+    },
+    "Source_Code": {
+        "message": "Källkod"
+    },
+    "Spaces": {
+        "message": "Mellanslag"
+    },
+    "Split_into_Lines": {
+        "message": "Dela upp i rader"
+    },
+    "Split_selection_by_line": {
+        "message": "Dela upp markeringen rad för rad"
+    },
+    "Start": {
+        "message": "Starta"
+    },
+    "Stop": {
+        "message": "Stoppa"
+    },
+    "Storage": {
+        "message": "Lagring"
+    },
+    "Store_data_in_incognito_mode": {
+        "message": "Lagra data i inkognitoläge"
+    },
+    "Strict": {
+        "message": "Strikt"
+    },
+    "Sublime": {
+        "message": "Sublime Text"
+    },
+    "Sublime_Mark": {
+        "message": "Sublime-märke"
+    },
+    "Subresource_Integrity": {
+        "message": "Integritetskontroll av underresurser"
+    },
+    "Swap_with_Sublime_Mark": {
+        "message": "Byt plats med Sublime-märket"
+    },
+    "Sync_Now": {
+        "message": "Synkronisera nu"
+    },
+    "Sync_Reset": {
+        "message": "Återställ"
+    },
+    "Sync_Type": {
+        "message": "Typ"
+    },
+    "Sync_failed": {
+        "message": "Synkroniseringen misslyckades"
+    },
+    "Sync_finished": {
+        "message": "Synkroniseringen är klar"
+    },
+    "Sync_is_running": {
+        "message": "Synkronisering pågår"
+    },
+    "Synchronize_your_scripts_across_browsers_and_operation_systems": {
+        "message": "Synkronisera dina skript mellan webbläsare och operativsystem"
+    },
+    "System_Tags": {
+        "message": "Systemtaggar"
+    },
+    "TabMode": {
+        "message": "Tabbtangentens funktion"
+    },
+    "Tab_Size": {
+        "message": "Tabbredd"
+    },
+    "Tab_URL": {
+        "message": "Flikens webbadress"
+    },
+    "Tabs": {
+        "message": "Tabbtecken"
+    },
+    "Tag_Already_Exists": {
+        "message": "Taggen finns redan"
+    },
+    "Tags": {
+        "message": "Taggar"
+    },
+    "Tam": {
+        "message": "Tam",
+        "description": "Name of the service bot"
+    },
+    "Tampermonkey_and_script_version": {
+        "message": "Tampermonkeys och skriptets versionsnummer"
+    },
+    "Tampermonkey_has_no_access_to_this_page": {
+        "message": "Tampermonkey har inte åtkomst till den här sidan"
+    },
+    "Tampermonkey_has_no_file_access_permission_": {
+        "message": "Tampermonkey saknar behörighet att komma åt lokala filer!"
+    },
+    "Tampermonkey_is_available_on_mobile_platforms": {
+        "message": "Tampermonkey finns för mobila enheter"
+    },
+    "Tampermonkey_might_not_be_able_to_provide_access_to_the_unsafe_context_when_this_is_disabled": {
+        "message": "Om du stänger av det här alternativet kan Tampermonkey förlora åtkomsten till den osäkra kontexten (unsafeWindow samt sidans funktioner och variabler)."
+    },
+    "Tampermonkey_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
+        "message": "Tampermonkey behöver startas om för att ändringen ska träda i kraft.\n\nVill du fortsätta?"
+    },
+    "Tampermonkey_version": {
+        "message": "Endast Tampermonkeys versionsnummer"
+    },
+    "Tampermonkey_won_t_inject_into_other_tab_types_anymore_": {
+        "message": "Tampermonkey kommer inte längre att köra skript i andra typer av flikar!"
+    },
+    "Templates": {
+        "message": "Mallar"
+    },
+    "Temporarily_allow": {
+        "message": "Tillåt tillfälligt"
+    },
+    "Temporary": {
+        "message": "Tillfällig"
+    },
+    "Temporary_domain_whitelist": {
+        "message": "Tillfälligt tillåtna domäner"
+    },
+    "Text": {
+        "message": "Text"
+    },
+    "TextArea": {
+        "message": "Textfält"
+    },
+    "Thank_you_very_much_": {
+        "message": "Tack så mycket!"
+    },
+    "The_Browser_API_mode_requires_a_special_permission_": {
+        "message": "Läget för webbläsarens API kräver en särskild behörighet."
+    },
+    "The_diff_for_this_script_is_too_large_to_render": {
+        "message": "Ändringarna i det här skriptet är för omfattande för att visas."
+    },
+    "The_downgraded_script_might_have_problems_to_read_its_stored_data_": {
+        "message": "Den äldre versionen av skriptet kan ha svårt att läsa sina sparade data!"
+    },
+    "The_origin_of_this_script_cant_be_determined_": {
+        "message": "Varning! Det går inte att avgöra varifrån skriptet kommer.\nDet kan ha installerats av en obehörig part för att stjäla dina privata uppgifter. En annan möjlighet är att webbläsarens grundinställningar, operativsystemet eller maskinvaran har ändrats.\n\nÖppna skriptet, granska det och spara det för att aktivera det."
+    },
+    "The_script_was_modified_locally_on_0date0__Updating_it_will_overwrite_your_changes_": {
+        "message": "Skriptet ändrades lokalt den $date$. Om du uppdaterar det skrivs dina ändringar över!",
+        "placeholders": {
+            "date": {
+                "content": "$1"
+            }
+        }
+    },
+    "The_script_was_successfully_deleted_": {
+        "message": "Skriptet har tagits bort."
+    },
+    "The_script_was_successfully_moved_to_the_trash_": {
+        "message": "Skriptet har flyttats till papperskorgen."
+    },
+    "The_update_url_has_changed_from_0oldurl0_to__0newurl0": {
+        "message": "Uppdateringsadressen har ändrats från:\n    ”$oldurl$”\n    till:\n    ”$newurl$”\n",
+        "placeholders": {
+            "oldurl": {
+                "content": "$1"
+            },
+            "newurl": {
+                "content": "$2"
+            }
+        }
+    },
+    "Theme": {
+        "message": "Tema"
+    },
+    "There_are_no_active_scripts__Do_you_want_to_search_for_userscripts_": {
+        "description": "A question asked by the service bot",
+        "message": "Det finns inga aktiva skript. Vill du söka efter användarskript?"
+    },
+    "There_are_unsaved_changed_": {
+        "message": "Det finns osparade ändringar.\nVill du verkligen stänga redigeraren?"
+    },
+    "There_is_an_update_for_0name0_avaiable_": {
+        "message": "Det finns en uppdatering för ”$name$”. :)",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "This_editor_is_tracking_the_changes_of_0name0_": {
+        "message": "Redigeraren följer ändringarna i $name$.",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "This_external_resource_will_not_auto_update__Please_delete_it_in_order_to_enable_updates_again_": {
+        "message": "Den här externa resursen uppdateras inte automatiskt! Ta bort resursen för att aktivera uppdateringarna igen."
+    },
+    "This_gives_this_script_the_permission_to_retrieve_and_send_data_from_and_to_every_webpage__This_is_potentially_unsafe__Are_you_sure_you_want_to_continue_": {
+        "message": "Detta ger skriptet behörighet att hämta data från och skicka data till vilken webbsida som helst. Det kan vara riskabelt!\n\nVill du verkligen fortsätta?"
+    },
+    "This_is_a_possibly_foisted_script_and_a_modification_will_enable_it_": {
+        "message": "Det går inte att avgöra varifrån skriptet kommer.\nDet kan ha installerats av en tredje part för att stjäla dina privata uppgifter. En annan möjlighet är att webbläsarens grundinställningar, operativsystemet eller maskinvaran har ändrats.\nÄndringen kommer att aktivera skriptet!"
+    },
+    "This_is_a_system_script": {
+        "message": "Det här är ett systemskript."
+    },
+    "This_is_a_userscript": {
+        "message": "Det här är ett användarskript skrivet i JavaScript"
+    },
+    "This_option_allows_the_Tampermonkey_homepage_and_some_script_hosting_pages_to_determine_the_Tampermonkey_version_and_whether_a_script_is_installed_": {
+        "message": "Med det här alternativet kan Tampermonkeys webbplats och vissa webbplatser som tillhandahåller skript se vilken version av Tampermonkey du använder. De kan också se om ett skript är installerat, vilken version det har och om det är aktiverat."
+    },
+    "This_script_does_not_provide_any__include_information_": {
+        "message": "Skriptet saknar direktiven @include och @match."
+    },
+    "This_script_does_not_require_any_special_powers_": {
+        "message": "Skriptet kräver inga särskilda behörigheter."
+    },
+    "This_script_has_access_to_https_pages": {
+        "message": "Det här objektet har åtkomst till HTTPS-sidor."
+    },
+    "This_script_has_full_web_access": {
+        "message": "Skriptet har obegränsad åtkomst till internet."
+    },
+    "This_script_has_local_modifications_and_needs_to_be_updated_manually": {
+        "message": "Skriptet har ändrats lokalt och måste uppdateras manuellt!"
+    },
+    "This_script_is_blacklisted_": {
+        "message": "Skriptet finns på spärrlistan!"
+    },
+    "This_script_stores_data": {
+        "message": "Skriptet lagrar data i Tampermonkey."
+    },
+    "This_script_was_deleted": {
+        "message": "Skriptet har tagits bort"
+    },
+    "This_script_was_deleted_by_the_hoster_": {
+        "message": "Skriptet har tagits bort av webbplatsen där det publicerades"
+    },
+    "This_script_was_executed_0count0_times": {
+        "message": "Antal gånger skriptet har körts: $count$",
+        "placeholders": {
+            "count": {
+                "content": "$1"
+            }
+        }
+    },
+    "This_script_was_executed_0count0_times_but_is_not_active_anymore": {
+        "message": "Antal gånger skriptet har körts: $count$. Det är inte längre aktivt.",
+        "placeholders": {
+            "count": {
+                "content": "$1"
+            }
+        }
+    },
+    "This_script_was_not_executed": {
+        "message": "Skriptet kördes inte"
+    },
+    "This_script_was_not_executed_yet": {
+        "message": "Skriptet har inte körts än.\n\nMöjliga orsaker när sidan lästes in:\n1. Tampermonkey var inte redo.\n2. Skriptet fanns inte eller var inaktiverat.\n3. Webbadressen matchade inte (vanligt i ensidesappar som ändrar adressen med JavaScript).\n\nAktivera fliken eller läs in den igen vid behov. Du kan också använda ett mer generellt `@match` och upptäcka adressändringar med `window.onurlchange`."
+    },
+    "This_tag_is_not_part_of_the_system_tag_list_": {
+        "message": "Taggen finns inte i listan över systemtaggar "
+    },
+    "This_will_overwrite_the_current_script_with_the_content_of_0name0__Are_you_sure_": {
+        "message": "Det aktuella skriptet skrivs över med innehållet i $name$.\n\nÄr du säker?",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "This_will_overwrite_your_global_settings_": {
+        "message": "Dina globala inställningar kommer att skrivas över!"
+    },
+    "This_will_remove_all_remote_data_from_sync_Ok_": {
+        "message": "Vill du verkligen ta bort alla data från synkroniseringstjänsten?"
+    },
+    "This_will_remove_all_scripts_and_reset_all_settings_Ok_": {
+        "message": "Vill du verkligen ta bort alla skript och återställa alla inställningar?"
+    },
+    "This_will_restart_Tampermonkey_Ok_": {
+        "message": "Vill du verkligen starta om Tampermonkey?"
+    },
+    "Today": {
+        "message": "I dag"
+    },
+    "Toggle": {
+        "message": "Växla"
+    },
+    "Toggle_Block_Comment": {
+        "message": "Lägg till eller ta bort blockkommentar"
+    },
+    "Toggle_Comment": {
+        "message": "Kommentera eller avkommentera"
+    },
+    "Toggle_Comment_Indented": {
+        "message": "Kommentera eller avkommentera med indrag"
+    },
+    "Toggle_Enable": {
+        "message": "Aktivera eller inaktivera"
+    },
+    "Trace": {
+        "message": "Spårning"
+    },
+    "Track_from_disk": {
+        "description": "A button to make the editor track changes from a file at the harddisk",
+        "message": "Följ ändringar i filen på disken"
+    },
+    "Transpose": {
+        "message": "Byt plats på tecken"
+    },
+    "Trash_Mode": {
+        "message": "Hantering av borttagna skript"
+    },
+    "Trash_bin": {
+        "message": "Papperskorg"
+    },
+    "Treat_like__match": {
+        "message": "Behandla som @match"
+    },
+    "Trigger_Update": {
+        "message": "Starta uppdateringen"
+    },
+    "Trim_trailing_whitespace_from_modified_lines": {
+        "message": "Ta bort avslutande blanktecken på ändrade rader"
+    },
+    "Try_to_install_as_script": {
+        "message": "Försök installera som skript"
+    },
+    "Type": {
+        "message": "Typ"
+    },
+    "URL": {
+        "message": "Webbadress"
+    },
+    "UUID": {
+        "message": "UUID"
+    },
+    "Unable_to_load_script_from_url_0url0": {
+        "message": "Det gick inte att läsa in skriptet från adressen:\n $url$",
+        "placeholders": {
+            "url": {
+                "content": "$1"
+            }
+        }
+    },
+    "Unable_to_parse_0name0": {
+        "message": "Det gick inte att tolka $name$",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "Unable_to_parse_this_": {
+        "message": "Det gick inte att tolka detta! :("
+    },
+    "Undo": {
+        "message": "Ångra"
+    },
+    "Unfold": {
+        "message": "Fäll ut"
+    },
+    "Unfold_All": {
+        "message": "Fäll ut alla"
+    },
+    "Unique_running_scripts": {
+        "message": "Unika skript som körs"
+    },
+    "Unknown_method_0name0": {
+        "message": "Okänd metod: $name$",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "Unsafe": {
+        "message": "Osäker"
+    },
+    "Update": {
+        "message": "Uppdatera"
+    },
+    "Update_Notification": {
+        "message": "Visa avisering om uppdatering"
+    },
+    "Update_URL_": {
+        "message": "Uppdateringsadress"
+    },
+    "Update_check_is_disabled": {
+        "message": "Uppdateringskontrollen för användarskript är avstängd eller kan inte utföras"
+    },
+    "Update_interval": {
+        "message": "Uppdateringsintervall"
+    },
+    "Update_local_script_0name0_0uuid0": {
+        "message": "Uppdatera det lokala skriptet ”$name$” ($uuid$)",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            },
+            "uuid": {
+                "content": "$2"
+            }
+        }
+    },
+    "Updated_to__0version0": {
+        "message": "Uppdaterad till $version$",
+        "placeholders": {
+            "version": {
+                "content": "$1"
+            }
+        }
+    },
+    "Updates": {
+        "message": "Uppdateringar"
+    },
+    "Upper_Case": {
+        "message": "Versaler"
+    },
+    "UserScripts_API": {
+        "message": "UserScripts API"
+    },
+    "UserScripts_API_Dynamic": {
+        "message": "UserScripts API (dynamiskt läge)"
+    },
+    "User_domain_blacklist": {
+        "message": "Domäner som du har spärrat"
+    },
+    "User_domain_whitelist": {
+        "message": "Domäner som du har tillåtit"
+    },
+    "User_excludes": {
+        "message": "Egna undantagsregler"
+    },
+    "User_includes": {
+        "message": "Egna inkluderingsregler"
+    },
+    "User_matches": {
+        "message": "Egna matchningsregler"
+    },
+    "User_modified": {
+        "message": "Ändrat"
+    },
+    "Userscript_Search": {
+        "message": "Sökning efter användarskript"
+    },
+    "Userscript_search_integration_mode": {
+        "message": "Integrerad sökning efter användarskript"
+    },
+    "Userscripts": {
+        "message": "Användarskript"
+    },
+    "Using__include_is_potentially_unsafe_and_may_be_obsolete_soon___0off0_disables__include_completely__0match0__is_safe__but_may_not_compatible_the_script_developers_intention__0unsafe0__mostly_keeps_the_legacy_behavior_0default0__means__0used_default0": {
+        "message": "Det kan vara osäkert att använda @include, och direktivet kan bli föråldrat i Manifest v3 i början av 2023. Här kan du välja hur @include ska tolkas. ”$off$” stänger av @include helt. ”$match$” är säkert, men kan ge ett annat resultat än skriptets utvecklare avsåg. ”$unsafe$” behåller i stort sett det tidigare beteendet. ”$default$” innebär för närvarande ”$used_default$”.",
+        "placeholders": {
+            "off": {
+                "content": "$1"
+            },
+            "match": {
+                "content": "$2"
+            },
+            "unsafe": {
+                "content": "$3"
+            },
+            "default": {
+                "content": "$4"
+            },
+            "used_default": {
+                "content": "$5"
+            }
+        }
+    },
+    "Utilities": {
+        "message": "Verktyg"
+    },
+    "VSCode": {
+        "message": "VS Code"
+    },
+    "Validate_if_given": {
+        "message": "Validera om det har angetts"
+    },
+    "Validate_if_supported": {
+        "message": "Validera om möjligt"
+    },
+    "Verbose": {
+        "message": "Utförlig"
+    },
+    "Version": {
+        "message": "Version"
+    },
+    "View": {
+        "message": "Visa"
+    },
+    "Vim": {
+        "message": "Vim"
+    },
+    "Waiting_for_sync_to_finish": {
+        "message": "Väntar på att synkroniseringen ska bli klar"
+    },
+    "Warning": {
+        "message": "Varning"
+    },
+    "Warning_unsafe_site_warnings_might_appear_": {
+        "message": "Varning! Om ett skript innehåller potentiellt skadliga webbadresser kan varningar om osäkra webbplatser visas."
+    },
+    "WebDAV": {
+        "message": "WebDAV"
+    },
+    "Whitelist": {
+        "message": "Lista över tillåtna sidor"
+    },
+    "Whitelisted_File_Extensions": {
+        "message": "Tillåtna filändelser"
+    },
+    "Whitelisted_Pages": {
+        "message": "Tillåtna sidor"
+    },
+    "Windows": {
+        "message": "Windows"
+    },
+    "Would_you_like_to_know_how_to_overwrite_or_extend_a_script_s_includes_and_or_excludes_": {
+        "description": "A question asked by the service bot",
+        "message": "Vill du veta hur du ersätter eller utökar reglerna för var ett skript ska köras och vilka sidor som ska undantas?"
+    },
+    "Would_you_like_to_learn_how_to_export_and_import_your_scripts_": {
+        "description": "A question asked by the service bot",
+        "message": "Vill du lära dig att exportera och importera dina skript?"
+    },
+    "Wrap_lines": {
+        "message": "Radbrytning"
+    },
+    "XHR_Security": {
+        "message": "XHR-säkerhet"
+    },
+    "Yandex_Disk": {
+        "message": "Yandex.Disk"
+    },
+    "Yank_Sublime_Mark": {
+        "message": "Klistra in texten som klipptes ut vid Sublime-märket"
+    },
+    "Yes": {
+        "message": "Ja"
+    },
+    "You_are_about_to_downgrade_a_UserScript": {
+        "message": "Obs! Nedgradering av användarskript"
+    },
+    "You_are_about_to_install_a_UserScript_": {
+        "message": "Installation av användarskript"
+    },
+    "You_are_about_to_modify_a_UserScript_": {
+        "message": "Ändring av användarskript"
+    },
+    "You_are_about_to_reinstall_a_UserScript_": {
+        "message": "Ominstallation av användarskript"
+    },
+    "You_are_about_to_update_a_UserScript_": {
+        "message": "Uppdatering av användarskript"
+    },
+    "You_can_add_your_custom_CSS_rules_here_": {
+        "message": "Här kan du lägga till egna CSS-regler för Tampermonkeys gränssnitt. Om något slutar fungera kan du återställa standardlayouten genom att lägga till ?layout=reset i slutet av inställningssidans webbadress."
+    },
+    "You_can_add_your_custom_linter_config_here_": {
+        "message": "Här kan du anpassa inställningarna för kodgranskaren."
+    },
+    "Your_language_is_not_supported__Click_here_to_get_intructions_how_to_translate_TM_": {
+        "message": "Saknas ditt språk?\nKlicka här för att läsa hur du översätter Tampermonkey."
+    },
+    "Your_whitelist_seems_to_include_executable_files_This_means_your_userscripts_may_download_malware_or_spyware_to_your_harddisk_": {
+        "message": "Listan över tillåtna filtyper verkar innehålla körbara filer!\nDet innebär att dina användarskript kan hämta skadlig programvara eller spionprogram till din dator!"
+    },
+    "Zip": {
+        "message": "Zip"
+    },
+    "__Please_choose__": {
+        "message": "-- Välj ett alternativ --"
+    },
+    "_not_set_": {
+        "message": "<ej angivet>"
+    },
+    "by_0name0": {
+        "message": "av $name$",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
+    },
+    "connect_mode": {
+        "message": "Kontrollera @connect"
+    },
+    "fatal_error": {
+        "message": "allvarligt fel"
+    },
+    "overwritten_by_user": {
+        "message": "åsidosätts av användarens inställning"
+    },
+    "require_and_resource": {
+        "message": "Externa resurser (@require och @resource)"
+    },
+    "severity_1": {
+        "message": "1 (säkrast)"
+    },
+    "severity_10": {
+        "message": "10 (minst säkert)"
+    },
+    "severity_2": {
+        "message": "2"
+    },
+    "severity_3": {
+        "message": "3"
+    },
+    "severity_4": {
+        "message": "4"
+    },
+    "severity_5": {
+        "message": "5"
+    },
+    "severity_6": {
+        "message": "6"
+    },
+    "severity_7": {
+        "message": "7"
+    },
+    "severity_8": {
+        "message": "8"
+    },
+    "severity_9": {
+        "message": "9"
+    },
+    "some_secs": {
+        "message": "några"
+    },
+    "strict_mode": {
+        "message": "strikt läge"
+    },
+    "top_level_await": {
+        "message": "await på toppnivå"
+    },
+    "v0version0": {
+        "message": "v$version$",
+        "placeholders": {
+            "version": {
+                "content": "$1"
+            }
+        }
+    }
+}
