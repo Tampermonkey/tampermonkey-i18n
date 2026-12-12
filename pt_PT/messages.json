@@ -36,7 +36,7 @@
         "message": "11"
     },
     "0count0_changes_exported": {
-        "message": "$count$ mudança(s) exportada(s)",
+        "message": "$count$ alteração(ões) exportada(s)",
         "placeholders": {
             "count": {
                 "content": "$1"
@@ -44,7 +44,7 @@
         }
     },
     "0count0_changes_imported": {
-        "message": "$count$ mudança(s) importada(s)",
+        "message": "$count$ alteração(ões) importada(s)",
         "placeholders": {
             "count": {
                 "content": "$1"
@@ -52,7 +52,7 @@
         }
     },
     "0count0_errors_or_hints_were_found_": {
-        "message": "$count$ erros ou avisos foram encontrados.",
+        "message": "Foram encontrados $count$ erros ou sugestões.",
         "placeholders": {
             "count": {
                 "content": "$1"
@@ -158,13 +158,13 @@
         "message": "5 minutos"
     },
     "A_recheck_of_the_GreaseMonkey_FF_compatibility_options_may_be_required_in_order_to_run_this_script_": {
-        "message": "Talvez seja necessária uma revalidação das opções de compatibilidade do GreaseMonkey/FF para executar este script."
+        "message": "Poderá ser necessário rever as opções de compatibilidade do GreaseMonkey/FF para executar este script."
     },
     "A_reload_is_required": {
         "message": "É necessário recarregar.\nTodas as alterações não guardadas serão perdidas!"
     },
     "A_request_to_a_cross_origin_resource_is_nothing_unusual__You_just_have_to_check_whether_this_script_has_a_good_reason_to_access_this_domain__For_example_there_are_only_a_very_few_reasons_for_a_userscript_to_contact_your_bank__Please_note_that_userscript_authors_can_avoid_this_dialog_by_adding_@connect_tags_to_their_scripts__You_can_change_your_opinion_at_any_time_at_the_scripts_settings_tab_": {
-        "message": "Um pedido a um recurso entre origens não é invulgar. Verifique se este script tem uma boa razão para aceder a este domínio.\nPor exemplo, há muito poucas razões para um userscript contactar o seu banco.\n\nTenha em conta que os autores de userscripts podem evitar este diálogo ao adicionar [url=$connect$]@connect[/url] aos seus scripts.\n\nPode alterar esta decisão a qualquer momento no separador de [url=$settings$]definições do script[/url].",
+        "message": "Um pedido a um recurso de outra origem não é invulgar. Verifique se este script tem uma boa razão para aceder a este domínio.\nPor exemplo, há muito poucas razões para um userscript contactar o seu banco.\n\nTenha em conta que os autores de userscripts podem evitar este diálogo ao adicionar [url=$connect$]etiquetas @connect[/url] aos seus scripts.\n\nPode alterar esta decisão a qualquer momento no separador de [url=$settings$]definições do script[/url].",
         "placeholders": {
             "connect": {
                 "content": "$1"
@@ -175,7 +175,7 @@
         }
     },
     "A_userscript_wants_to_access_a_cross_origin_resource_": {
-        "message": "Um userscript quer aceder a um recurso entre origens."
+        "message": "Um userscript quer aceder a um recurso de outra origem."
     },
     "Aborted_by_user": {
         "message": "Interrompido pelo utilizador"
@@ -225,10 +225,10 @@
         }
     },
     "Add_cursor_to_next_line": {
-        "message": "Adicionar cursor na próxima linha"
+        "message": "Adicionar cursor à linha seguinte"
     },
     "Add_cursor_to_prev_line": {
-        "message": "Adicionar cursor na linha anterior"
+        "message": "Adicionar cursor à linha anterior"
     },
     "Add_new_script___": {
         "message": "Criar um novo script..."
@@ -263,7 +263,7 @@
         "message": "Todos os separadores"
     },
     "Allow_Tampermonkey_to_collect_anonymous_statistics": {
-        "message": "Permitir que o Tampermonkey recolha estatísticas anónimas através de uma instalação autoalojada do Matomo. Isto ajuda a melhorar o Tampermonkey e a orientar o desenvolvimento. Desative esta opção apenas se não pretender partilhar estes dados."
+        "message": "Permitir que o Tampermonkey recolha estatísticas anónimas através de uma instalação autoalojada do Matomo. Isto ajuda a melhorar o Tampermonkey e a orientar o desenvolvimento. Se não concordar, basta desativar esta opção."
     },
     "Allow_communication_with_cooperate_pages": {
         "message": "Permitir comunicação com páginas cooperantes"
@@ -278,7 +278,7 @@
         "message": "Tipos de separador predefinidos onde os scripts podem ser executados"
     },
     "Alltime_running_instances": {
-        "message": "Instâncias em execução"
+        "message": "Total de instâncias executadas"
     },
     "Always": {
         "message": "Sempre"
@@ -302,10 +302,10 @@
         "message": "Proibir sempre o domínio"
     },
     "An_error_occured_during_import_": {
-        "message": "Ocorreu um erro durante a importação. Por favor, verifique a consola para mais informações! (CTRL+SHIFT+J)"
+        "message": "Ocorreu um erro durante a importação."
     },
     "An_internal_error_occured_Do_you_want_to_visit_the_forum_": {
-        "message": "Ocorreu um erro interno. Se este problema persistir mesmo depois de reiniciar o navegador, clique em OK e reporte o problema no fórum.\n\nAbrir o fórum do Tampermonkey?"
+        "message": "Ocorreu um erro interno. Se este problema persistir mesmo depois de reiniciar o navegador, clique em OK e comunique o problema no fórum.\n\nQuer visitar o fórum do Tampermonkey?"
     },
     "Anonymous_statistics": {
         "message": "Estatísticas anónimas"
@@ -325,7 +325,7 @@
         "message": "Anúncios"
     },
     "Antifeature_miner": {
-        "message": "Mineração de Criptomoedas"
+        "message": "Mineração de criptomoedas"
     },
     "Antifeature_no_details": {
         "message": "Nenhum detalhe fornecido"
@@ -349,11 +349,11 @@
         "message": "Aplicar atualização"
     },
     "Are_you_sure_that_you_don_t_want_to_be_notified_of_updates_": {
-        "message": "Quando o Tampermonkey é atualizado pelo navegador, também é reiniciado. Infelizmente, isto pode interromper scripts em execução!\n\nTem a certeza de que não quer ser notificado sobre atualizações?"
+        "message": "Quando o Tampermonkey é atualizado pelo navegador, também é reiniciado. Infelizmente, isto pode interromper scripts em execução!\n\nTem a certeza de que não quer receber notificações de atualizações?"
     },
     "Are_you_unsure_about_what__sandbox_value_to_use_": {
         "description": "A question asked by the service bot",
-        "message": "Tens dúvidas sobre que valor @sandbox utilizar?"
+        "message": "Tem dúvidas sobre que valor @sandbox utilizar?"
     },
     "Ask_if_unknown": {
         "message": "Perguntar se for desconhecido"
@@ -377,7 +377,7 @@
         "message": "Automático"
     },
     "Auto_Indent_all": {
-        "message": "Autoindentar tudo"
+        "message": "Indentar tudo automaticamente"
     },
     "Auto_reload_on_script_enabled": {
         "message": "Recarregar páginas automaticamente"
@@ -386,7 +386,7 @@
         "message": "Recarregar as páginas afetadas se o script for ativado/desativado"
     },
     "Auto_syntax_check_max_length": {
-        "message": "Tamanho máximo da verificação automática"
+        "message": "Tamanho máximo para a verificação automática de sintaxe"
     },
     "Auto_syntax_check_on_typing": {
         "message": "Verificação automática de sintaxe ao escrever"
@@ -421,7 +421,7 @@
         }
     },
     "Blacklist_Severity": {
-        "message": "Bloquear a partir do nível de segurança"
+        "message": "Bloquear a partir do nível de gravidade"
     },
     "Blacklisted_Pages": {
         "message": "Páginas na lista negra"
@@ -456,7 +456,7 @@
         "message": "Casual"
     },
     "Center_Cursor": {
-        "message": "Cursor central"
+        "message": "Centrar no cursor"
     },
     "Changelog": {
         "message": "Registo de alterações"
@@ -527,7 +527,7 @@
         "message": "Colunas"
     },
     "Comment": {
-        "message": "Comentar"
+        "message": "Comentário"
     },
     "Config_Mode": {
         "message": "Modo de configuração"
@@ -565,7 +565,7 @@
         "message": "Copiar"
     },
     "Cross_Origin_Request_Permission": {
-        "message": "Permissão para pedidos entre origens"
+        "message": "Permissão para pedidos a outras origens"
     },
     "Current_Version": {
         "message": "Versão atual"
@@ -616,22 +616,22 @@
         "message": "Apagar linha"
     },
     "Delete_Line_Left": {
-        "message": "Apagar linha esquerda"
+        "message": "Apagar até ao início da linha"
     },
     "Delete_Line_Right": {
-        "message": "Apagar linha direita"
+        "message": "Apagar até ao fim da linha"
     },
     "Delete_all": {
         "message": "Eliminar tudo"
     },
     "Delete_to_Next_Word_Boundary": {
-        "message": "Apagar até próximo limite de palavras"
+        "message": "Apagar até ao limite de palavra seguinte"
     },
     "Delete_to_Previous_Word_Boundary": {
-        "message": "Apagar até limite de palavras anterior"
+        "message": "Apagar até ao limite de palavra anterior"
     },
     "Delete_to_Sublime_Mark": {
-        "message": "Apagar até Sublime Mark"
+        "message": "Apagar até à Sublime Mark"
     },
     "Deleted_on": {
         "message": "Eliminado em"
@@ -640,10 +640,10 @@
         "message": "Descrição"
     },
     "Destination_URL": {
-        "message": "URL destino"
+        "message": "URL de destino"
     },
     "Destination_domain": {
-        "message": "Domínio destino"
+        "message": "Domínio de destino"
     },
     "Details": {
         "message": "Detalhes"
@@ -671,23 +671,23 @@
     },
     "Do_you_need_help_finding_Tampermonkey_s_console_output_": {
         "description": "A question asked by the service bot",
-        "message": "Precisas de ajuda para encontrar a saída da consola do Tampermonkey?"
+        "message": "Precisa de ajuda para encontrar a saída da consola do Tampermonkey?"
     },
     "Do_you_need_help_installing_new_scripts_to_Tampermonkey_": {
         "description": "A question asked by the service bot",
-        "message": "Precisas de ajuda para instalar novos scripts no Tampermonkey?"
+        "message": "Precisa de ajuda para instalar novos scripts no Tampermonkey?"
     },
     "Do_you_need_help_syncing_all_your_installed_scripts_to_another_browser_": {
         "description": "A question asked by the service bot",
-        "message": "Precisas de ajuda para sincronizar todos os scripts instalados com outro navegador?"
+        "message": "Precisa de ajuda para sincronizar todos os scripts instalados com outro navegador?"
     },
     "Do_you_need_help_viewing_and_editing_values_stored_by_a_userscript_": {
         "description": "A question asked by the service bot",
-        "message": "Precisas de ajuda para ver e editar valores guardados por um userscript?"
+        "message": "Precisa de ajuda para ver e editar valores guardados por um userscript?"
     },
     "Do_you_need_help_working_with_Tampermonkey_": {
         "description": "A question asked by the service bot",
-        "message": "Precisas de ajuda para utilizar o Tampermonkey?"
+        "message": "Precisa de ajuda para utilizar o Tampermonkey?"
     },
     "Do_you_really_want_to_store_fixed_code_": {
         "message": "A opção '$option$' está ativada!\n\nDeseja mesmo guardar o código corrigido?",
@@ -699,11 +699,11 @@
     },
     "Do_you_want_to_know_how_to_allow_Tampermonkey_access_to_local_file_URIs_": {
         "description": "A question asked by the service bot",
-        "message": "Queres saber como permitir que o Tampermonkey aceda a URIs de ficheiros locais?"
+        "message": "Quer saber como permitir que o Tampermonkey aceda a URIs de ficheiros locais?"
     },
     "Do_you_want_to_use_an_external_editor_to_edit_your_scripts__nWould_you_like_to_know_how_to_set_this_up_": {
         "description": "A question asked by the service bot",
-        "message": "Queres utilizar um editor externo para editar os teus scripts?\nGostavas de saber como o configurar?"
+        "message": "Quer utilizar um editor externo para editar os seus scripts?\nGostaria de saber como o configurar?"
     },
     "Document_End": {
         "message": "Fim do documento"
@@ -712,16 +712,16 @@
         "message": "Início do documento"
     },
     "Does_not_run_in_incognito_tabs": {
-        "message": "Não executar em separadores de navegação anónima"
+        "message": "Não é executado em separadores de navegação anónima"
     },
     "Does_not_run_in_normal_tabs": {
-        "message": "Não executar em separadores normais"
+        "message": "Não é executado em separadores normais"
     },
     "Dont_ask_again": {
-        "message": "Não perguntar novamente"
+        "message": "Não voltar a perguntar"
     },
     "Dont_ask_me_for_simple_script_updates": {
-        "message": "Não me pergunte por simples atualizações de scripts"
+        "message": "Não pedir confirmação para atualizações simples de scripts"
     },
     "Downgrade": {
         "message": "Reverter"
@@ -730,7 +730,7 @@
         "message": "Modo de transferência"
     },
     "Downloaded_from_0url0": {
-        "message": "Descarregado de: $url$",
+        "message": "Transferido de: $url$",
         "placeholders": {
             "url": {
                 "content": "$1"
@@ -768,7 +768,7 @@
         "message": "Ativar editor melhorado"
     },
     "Enable_Script_Sync": {
-        "message": "Ativar sincronização de scripts"
+        "message": "Ativar sincronização de userscripts"
     },
     "Enable_Tags": {
         "message": "Ativar etiquetas"
@@ -792,7 +792,7 @@
         "message": "Ativado"
     },
     "Enabling_this_makes_it_easy_for_scripts_to_leak_it_s_granted_powers_to_the_page_Therefore__off__is_the_safest_option_": {
-        "message": "Ativar isto torna muito fácil os userscripts exporem as permissões concedidas à página. Portanto, \"$off$\" é a opção mais segura, mas pode causar problemas de compatibilidade.",
+        "message": "Ativar isto torna muito fácil que os userscripts exponham à página as permissões que lhes foram concedidas. Por isso, \"$off$\" é a opção mais segura, mas pode causar problemas de compatibilidade.",
         "placeholders": {
             "off": {
                 "content": "$1"
@@ -803,7 +803,7 @@
         "message": "Forçar"
     },
     "Enter_the_new_rule": {
-        "message": "Adicionar nova regra"
+        "message": "Introduza a nova regra"
     },
     "Error": {
         "message": "Erro"
@@ -827,7 +827,7 @@
         "message": "Semanalmente"
     },
     "Exclude_0domain0": {
-        "message": "Apagar $domain$",
+        "message": "Excluir $domain$",
         "placeholders": {
             "domain": {
                 "content": "$1"
@@ -835,7 +835,7 @@
         }
     },
     "Exclude_s__": {
-        "message": "Exclusão(ões):"
+        "message": "Exclusão(ões)"
     },
     "Execute_now": {
         "message": "Executar agora"
@@ -889,7 +889,7 @@
         "message": "Rápido"
     },
     "Favicon_Service": {
-        "message": "Serviço de Favicon"
+        "message": "Serviço de favicons"
     },
     "Features": {
         "message": "Funcionalidades"
@@ -904,31 +904,31 @@
         "message": "Localizar"
     },
     "Find_All_Under": {
-        "message": "Localizar todos sob"
+        "message": "Localizar todas as palavras iguais à do cursor"
     },
     "Find_Next": {
-        "message": "Localizar próximo"
+        "message": "Localizar seguinte"
     },
     "Find_Previous": {
         "message": "Localizar anterior"
     },
     "Find_Under": {
-        "message": "Localizar sob"
+        "message": "Localizar a palavra sob o cursor"
     },
     "Find_Under_Previous": {
-        "message": "Localizar sob anterior"
+        "message": "Localizar a palavra sob o cursor (anterior)"
     },
     "Find_incremental": {
-        "message": "Localizar incremental"
+        "message": "Localização incremental"
     },
     "Find_incremental_reverse": {
-        "message": "Localizar incremental reverso"
+        "message": "Localização incremental inversa"
     },
     "Fix_wrappedJSObject_property_access": {
-        "message": "Modificar acesso de propriedade wrappedJSObject"
+        "message": "Corrigir o acesso à propriedade wrappedJSObject"
     },
     "Focus_tab": {
-        "message": "Focar separador de origem"
+        "message": "Ir para o separador de origem"
     },
     "Fold": {
         "message": "Recolher"
@@ -937,10 +937,10 @@
         "message": "Recolher tudo"
     },
     "Folding": {
-        "message": "Recolher"
+        "message": "Recolher/expandir"
     },
     "Font_Size": {
-        "message": "Tamanho da fonte"
+        "message": "Tamanho do tipo de letra"
     },
     "Forbid_once": {
         "message": "Proibir uma vez"
@@ -963,7 +963,7 @@
         }
     },
     "Full_reset": {
-        "message": "Reposição total"
+        "message": "Reposição de fábrica"
     },
     "GM_compat_options_": {
         "message": "Opções de compatibilidade GM/FF"
@@ -972,7 +972,7 @@
         "message": "Geral"
     },
     "Get_new_scripts___": {
-        "message": "Obter novos scripts..."
+        "message": "Procurar novos scripts..."
     },
     "Get_some_scripts___": {
         "message": "Obter alguns scripts..."
@@ -993,16 +993,16 @@
         "message": "Google Drive"
     },
     "Grant_all": {
-        "message": "Conceder todos"
+        "message": "Conceder todas"
     },
     "Grant_selected": {
-        "message": "Conceder selecionados"
+        "message": "Conceder selecionadas"
     },
     "Group_Left": {
-        "message": "Agrupar à esquerda"
+        "message": "Ir para o grupo à esquerda"
     },
     "Group_Right": {
-        "message": "Agrupar à direita"
+        "message": "Ir para o grupo à direita"
     },
     "Help": {
         "message": "Ajuda"
@@ -1011,7 +1011,7 @@
         "message": "Ocultar os scripts desativados"
     },
     "Hide_notification_after": {
-        "message": "Esconder notificações após"
+        "message": "Ocultar notificação após"
     },
     "Highlight_selection_matches": {
         "message": "Destacar correspondências da seleção"
@@ -1020,7 +1020,7 @@
         "message": "Destacar espaços em branco finais"
     },
     "Homepage": {
-        "message": "Página Inicial"
+        "message": "Página inicial"
     },
     "Host_permissions_denied_by_user_": {
         "message": "Permissões de host negadas pelo utilizador:"
@@ -1044,10 +1044,10 @@
         "message": "Importar"
     },
     "Import_from_URL": {
-        "message": "Importar do URL"
+        "message": "Importar de um URL"
     },
     "Import_from_file": {
-        "message": "Importar do ficheiro"
+        "message": "Importar de um ficheiro"
     },
     "Import_remote_script_0uuid0": {
         "message": "Importar script remoto ($uuid$)",
@@ -1078,13 +1078,13 @@
         "message": "Incluir definições do Tampermonkey"
     },
     "Include_s__": {
-        "message": "Inclusão(ões):"
+        "message": "Inclusão(ões)"
     },
     "Include_script_externals": {
         "message": "Incluir recursos externos do script"
     },
     "Include_script_storage": {
-        "message": "Incluir armazenamento de script"
+        "message": "Incluir armazenamento do script"
     },
     "Includes_Excludes": {
         "message": "Inclusões/Exclusões"
@@ -1093,7 +1093,7 @@
         "message": "Separadores de navegação anónima"
     },
     "Incremental_Find": {
-        "message": "Localizar incremental"
+        "message": "Localização incremental"
     },
     "Indent": {
         "message": "Indentar"
@@ -1114,7 +1114,7 @@
         "message": "Informação"
     },
     "Inject_Mode": {
-        "message": "Modo Inject"
+        "message": "Modo de injeção"
     },
     "Insert_Line_After": {
         "message": "Inserir linha depois"
@@ -1132,7 +1132,7 @@
         "message": "Instalar este script"
     },
     "Installed_Version_": {
-        "message": "Versão Instalada:"
+        "message": "Versão instalada"
     },
     "Installed_userscripts": {
         "message": "Userscripts instalados"
@@ -1141,10 +1141,10 @@
         "message": "Instantâneo"
     },
     "Invalid_UserScript__Sry_": {
-        "message": "Userscript inválido. Desculpe!"
+        "message": "Userscript inválido!"
     },
     "Invalid_UserScript_name__Sry_": {
-        "message": "Nome de userscript inválido. Desculpe!"
+        "message": "Nome de userscript inválido!"
     },
     "Invert": {
         "message": "Inverter"
@@ -1159,10 +1159,10 @@
         "message": "Ir para a linha"
     },
     "Just_another_service_provided_by_your_friendly_script_updater_": {
-        "message": "Apenas outro serviço disponibilizado pelo seu amigo atualizador de scripts:"
+        "message": "Mais um serviço do seu simpático atualizador de scripts"
     },
     "Key_Mapping": {
-        "message": "Mapeamento de Chaves"
+        "message": "Mapeamento de teclas"
     },
     "Language": {
         "message": "Idioma"
@@ -1183,7 +1183,7 @@
         "message": "As permissões de host limitadas em tempo de execução podem afetar algumas funcionalidades do Tampermonkey, como a atualização de scripts, o GM_xmlhttpRequest e outras!"
     },
     "Line_Case_Insensitive": {
-        "message": "Não diferenciar maiúsculas/minúsculas da linha"
+        "message": "Linhas, sem distinguir maiúsculas de minúsculas"
     },
     "Line_Down": {
         "message": "Linha abaixo"
@@ -1227,10 +1227,10 @@
         "message": "Tipo MIME"
     },
     "Malicious_scripts_can_violate_your_privacy_": {
-        "message": "Scripts maliciosos podem violar a sua privacidade e agir em seu nome!\nCertifique-se de que instala apenas scripts de fontes em que confia."
+        "message": "Scripts maliciosos podem violar a sua privacidade e agir em seu nome!\nInstale apenas scripts de fontes em que confia."
     },
     "Manual_Script_Blacklist": {
-        "message": "Userscript manual e lista negra de @require"
+        "message": "Lista negra manual de userscripts e de @require"
     },
     "Matching_URL": {
         "message": "URL correspondente"
@@ -1239,7 +1239,7 @@
         "message": "Modificar"
     },
     "Modifying_a_script_will_disable_automatic_script_updates_": {
-        "message": "Modificar um script irá desativar a atualização automática do script!"
+        "message": "Modificar um script desativa as atualizações automáticas desse script!"
     },
     "Move_Line_Down": {
         "message": "Mover linha para baixo"
@@ -1263,22 +1263,22 @@
         "message": "Nova versão"
     },
     "New_script_template_": {
-        "message": "Novo modelo de userscript"
+        "message": "Modelo para novos userscripts"
     },
     "New_userscript": {
-        "message": "<Novo Userscript>"
+        "message": "<Novo userscript>"
     },
     "Next_Bookmark": {
-        "message": "Próximo marcador"
+        "message": "Marcador seguinte"
     },
     "Next_Problem": {
-        "message": "Próximo problema"
+        "message": "Problema seguinte"
     },
     "Next_tab": {
-        "message": "Próximo separador"
+        "message": "Separador seguinte"
     },
     "Next_theme": {
-        "message": "Próximo tema"
+        "message": "Tema seguinte"
     },
     "No": {
         "message": "Não"
@@ -1293,10 +1293,10 @@
         "message": "Nenhuma entrada encontrada"
     },
     "No_frames": {
-        "message": "Executar apenas na frame superior"
+        "message": "Executar apenas na frame principal"
     },
     "No_previously_denied_runtime_host_permissions_found": {
-        "message": "Não foram encontradas permissões de host de execução negadas anteriormente"
+        "message": "Não foram encontradas permissões de host em tempo de execução negadas anteriormente"
     },
     "No_script_is_installed": {
         "message": "Não existem scripts instalados"
@@ -1344,17 +1344,17 @@
         "message": "OneDrive"
     },
     "One_error_or_hint_was_found_": {
-        "message": "Um erro ou aviso foi encontrado."
+        "message": "Foi encontrado um erro ou uma sugestão."
     },
     "One_of_your_scripts_is_blacklisted__Would_you_like_to_know_why_": {
         "description": "A question asked by the service bot",
-        "message": "Um dos teus scripts está na lista negra. Gostavas de saber porquê?"
+        "message": "Um dos seus scripts está na lista negra. Gostaria de saber porquê?"
     },
     "One_or_more_compatibility_options_are_set": {
         "message": "Uma ou mais opções de compatibilidade estão ativadas. Talvez seja boa ideia revê-las."
     },
     "Only_Manual": {
-        "message": "Manual apenas"
+        "message": "Apenas manual"
     },
     "Only_files_with_these_extensions_can_be_saved_to_the_harddisk_Be_careful_to_not_allow_file_extensions_that_represent_executables_at_your_operating_system_": {
         "message": "Apenas ficheiros com estas extensões podem ser guardados no disco rígido.\nTenha cuidado para não permitir extensões de ficheiro que correspondam a executáveis no seu sistema operativo!"
@@ -1400,7 +1400,7 @@
         "message": "Permanente"
     },
     "Please_check_the_0editor0_documentation_for_more_details_": {
-        "message": "Ver a documentação do $editor$ para mais detalhes.",
+        "message": "Consulte a documentação do $editor$ para mais detalhes.",
         "placeholders": {
             "editor": {
                 "content": "$1"
@@ -1408,16 +1408,16 @@
         }
     },
     "Please_consider_a_contribution": {
-        "message": "Por favor, considere um donativo"
+        "message": "Considere fazer um donativo"
     },
     "Please_enable_anonymous_statistics_and_help_to_improve_this_extension_": {
-        "message": "Ative as estatísticas anónimas para ajudar a melhorar esta extensão. São recolhidos apenas dados técnicos e dados de interação com a extensão. Clique aqui para mais informações."
+        "message": "Ative as estatísticas anónimas para ajudar a melhorar esta extensão. São recolhidos apenas dados técnicos e dados de interação com a extensão. Clique aqui para mais informações sobre estes dados."
     },
     "Please_enable_the_allow_userscripts_extension_setting_": {
-        "message": "Ative a opção `Permitir scripts de utilizador` nas definições da extensão. Clique aqui para mais informações."
+        "message": "Ative a opção `Permitir scripts do utilizador` nas definições da extensão. Clique aqui para mais informações."
     },
     "Please_select_a_file": {
-        "message": "Selecionar ficheiro"
+        "message": "Selecione um ficheiro"
     },
     "Please_wait___": {
         "message": "Aguarde..."
@@ -1445,7 +1445,7 @@
         "message": "Processar com o navegador"
     },
     "Proxy_Permission": {
-        "message": "Permissão de Proxy"
+        "message": "Permissão de proxy"
     },
     "Raw_and_JavaScript": {
         "message": "Raw e JavaScript"
@@ -1462,16 +1462,16 @@
         "message": "Tem a certeza de que pretende eliminar permanentemente todos os userscripts?"
     },
     "Really_delete_the_selected_items_": {
-        "message": "Tem a certeza de que pretende eliminar os itens selecionados?"
+        "message": "Tem a certeza de que pretende eliminar todos os itens selecionados?"
     },
     "Really_factory_reset_the_selected_items_": {
-        "message": "Tem a certeza de que pretende repor os itens selecionados para as predefinições de fábrica?"
+        "message": "Tem a certeza de que pretende repor todos os itens selecionados para as predefinições de fábrica?"
     },
     "Really_factory_reset_this_script_": {
         "message": "Tem a certeza de que pretende repor este script para as predefinições de fábrica?"
     },
     "Really_reset_all_changes_": {
-        "message": "Tem a certeza de que pretende repor todas as alterações?"
+        "message": "Tem a certeza de que pretende descartar as alterações?"
     },
     "Really_restore_all_userscripts_": {
         "message": "Tem a certeza de que pretende restaurar todos os userscripts?"
@@ -1492,7 +1492,7 @@
         "message": "Recarregar"
     },
     "Remind_me_later": {
-        "message": "Lembrar-me depois"
+        "message": "Lembrar mais tarde"
     },
     "Remove": {
         "message": "Remover"
@@ -1504,7 +1504,7 @@
         "message": "Remover totalmente (possivelmente não seguro)"
     },
     "Remove_local_script_0name0_0uuid0": {
-        "message": "Remover script local \"$name$\" ($uuid$)",
+        "message": "Eliminar script local \"$name$\" ($uuid$)",
         "placeholders": {
             "name": {
                 "content": "$1"
@@ -1515,7 +1515,7 @@
         }
     },
     "Remove_remote_script_0name0_0uuid0": {
-        "message": "Remover script remoto \"$name$\" ($uuid$)",
+        "message": "Eliminar script remoto \"$name$\" ($uuid$)",
         "placeholders": {
             "name": {
                 "content": "$1"
@@ -1538,13 +1538,13 @@
         "message": "Substituir tudo"
     },
     "Replace_for_each_statements": {
-        "message": "Substituir statements 'for each'"
+        "message": "Substituir instruções 'for each'"
     },
     "Replace_with": {
         "message": "Substituir por"
     },
     "Report_a_bug": {
-        "message": "Reportar um erro"
+        "message": "Comunicar um erro"
     },
     "Report_an_issue_to_the_script_hoster_": {
         "message": "Denunciar abuso ao alojador do script.\n(Pode ser necessária uma conta de utilizador.)"
@@ -1574,25 +1574,25 @@
         "message": "Restaurar tudo"
     },
     "Revoke_Access_Token": {
-        "message": "Revogar Token de Acesso"
+        "message": "Revogar token de acesso"
     },
     "Run_at": {
-        "message": "Executar em"
+        "message": "Momento de execução"
     },
     "Run_in": {
         "message": "Executar em"
     },
     "Run_syntax_check": {
-        "message": "Executar validação de sintaxe"
+        "message": "Verificar sintaxe"
     },
     "Running_scripts": {
-        "message": "A executar instâncias de scripts"
+        "message": "Instâncias de scripts em execução"
     },
     "Runtime_Host_Permissions": {
-        "message": "Permissões de host de tempo de execução"
+        "message": "Permissões de host em tempo de execução"
     },
     "Sandbox_Mode": {
-        "message": "Modo Sandbox"
+        "message": "Modo sandbox"
     },
     "Save": {
         "message": "Guardar"
@@ -1604,7 +1604,7 @@
         "message": "Digitalize o código QR para utilizar o Tampermonkey no telemóvel ou tablet."
     },
     "Script_0name0_is_slowing_down_some_page_loads_": {
-        "message": "O userscript '$name$' está a tornar mais lento o carregamento de algumas páginas",
+        "message": "O userscript '$name$' está a tornar mais lento o carregamento das páginas",
         "placeholders": {
             "name": {
                 "content": "$1"
@@ -1612,7 +1612,7 @@
         }
     },
     "Script_Blacklist_Source": {
-        "message": "Fonte da lista negra de scripts"
+        "message": "Fonte da lista negra de userscripts"
     },
     "Script_Include_Mode": {
         "message": "Modo @include do userscript"
@@ -1627,10 +1627,10 @@
         "message": "Deteção do URL do userscript"
     },
     "Script_Update": {
-        "message": "Atualização de Script"
+        "message": "Atualização de userscripts"
     },
     "Script_authors_can_secure_external_resources_by_adding_a_SRI_hash_to_the_URL_": {
-        "message": "Os autores de scripts externos podem assegurar recursos externos ao adicionar um hash SRI ao URL."
+        "message": "Os autores de scripts podem proteger os recursos externos adicionando um hash SRI ao URL de origem."
     },
     "Script_cookies_access": {
         "message": "Permitir que os scripts acedam a cookies"
@@ -1642,7 +1642,7 @@
         "message": "Comandos de menu do userscript"
     },
     "Script_name_0name0": {
-        "message": "Nome do script: $name$",
+        "message": "Nome do userscript: $name$",
         "placeholders": {
             "name": {
                 "content": "$1"
@@ -1650,7 +1650,7 @@
         }
     },
     "Script_order": {
-        "message": "Ordem de scripts"
+        "message": "Ordem dos userscripts"
     },
     "Scripts_activated_by_context_menu": {
         "message": "Userscripts com @run-at context-menu"
@@ -1662,10 +1662,10 @@
         "message": "Procurar por"
     },
     "Search_for_userscripts_for_this_tab": {
-        "message": "Procurar por userscripts nesta página"
+        "message": "Procurar userscripts para esta página"
     },
     "Searching_for_userscripts_for_this_tab": {
-        "message": "A procurar userscripts para este separador..."
+        "message": "A procurar userscripts..."
     },
     "Security": {
         "message": "Segurança"
@@ -1683,16 +1683,16 @@
         "message": "Selecionar linha"
     },
     "Select_Next_Occurrence": {
-        "message": "Selecionar próxima ocorrência"
+        "message": "Selecionar ocorrência seguinte"
     },
     "Select_Scope": {
-        "message": "Selecionar alcance"
+        "message": "Selecionar âmbito"
     },
     "Select_between_Brackets": {
         "message": "Selecionar entre parênteses"
     },
     "Select_to_Sublime_Mark": {
-        "message": "Selecionar até Sublime Mark"
+        "message": "Selecionar até à Sublime Mark"
     },
     "Selection": {
         "message": "Seleção"
@@ -1722,10 +1722,10 @@
         "message": "Tamanho"
     },
     "Skip_and_select_next_occurrence": {
-        "message": "Saltar e selecionar a próxima ocorrência"
+        "message": "Saltar e selecionar a ocorrência seguinte"
     },
     "Skip_timeout__0seconds0_seconds_": {
-        "message": "Saltar tempo esgotado ($seconds$ segundos)",
+        "message": "Ignorar a espera ($seconds$ segundos)",
         "placeholders": {
             "seconds": {
                 "content": "$1"
@@ -1736,7 +1736,7 @@
         "message": "Inteligente"
     },
     "Smart_Backspace": {
-        "message": "Backspace Inteligente"
+        "message": "Backspace inteligente"
     },
     "Some_URLs_are_restricted_by_a_setting_": {
         "message": "Alguns URLs estão restringidos por uma definição!"
@@ -1751,7 +1751,7 @@
         "message": "Ordenar"
     },
     "Source": {
-        "message": "Fonte"
+        "message": "Origem"
     },
     "Source_Code": {
         "message": "Código-fonte"
@@ -1787,10 +1787,10 @@
         "message": "Sublime Mark"
     },
     "Subresource_Integrity": {
-        "message": "Integridade de subrecursos"
+        "message": "Integridade de sub-recursos"
     },
     "Swap_with_Sublime_Mark": {
-        "message": "Trocar com Sublime Mark"
+        "message": "Trocar com a Sublime Mark"
     },
     "Sync_Now": {
         "message": "Executar agora"
@@ -1802,7 +1802,7 @@
         "message": "Tipo"
     },
     "Sync_failed": {
-        "message": "Falha na sincronia"
+        "message": "Falha na sincronização"
     },
     "Sync_finished": {
         "message": "Sincronização concluída"
@@ -1817,19 +1817,19 @@
         "message": "Etiquetas do sistema"
     },
     "TabMode": {
-        "message": "Tabulação"
+        "message": "Modo da tecla Tab"
     },
     "Tab_Size": {
-        "message": "Tamanho do separador"
+        "message": "Tamanho da tabulação"
     },
     "Tab_URL": {
         "message": "URL do separador"
     },
     "Tabs": {
-        "message": "Separadores"
+        "message": "Tabulações"
     },
     "Tag_Already_Exists": {
-        "message": "A etiqueta já existe"
+        "message": "Esta etiqueta já existe"
     },
     "Tags": {
         "message": "Etiquetas"
@@ -1854,13 +1854,13 @@
         "message": "O Tampermonkey pode não conseguir fornecer acesso ao contexto inseguro (unsafeWindow, variáveis e funções da página) quando esta opção estiver desativada."
     },
     "Tampermonkey_needs_to_be_restarted_to_make_this_change_apply_Do_you_want_to_continue_": {
-        "message": "O Tampermonkey precisa de ser reiniciado para aplicar esta alteração.\n\nQueres continuar?"
+        "message": "O Tampermonkey precisa de ser reiniciado para aplicar esta alteração.\n\nQuer continuar?"
     },
     "Tampermonkey_version": {
         "message": "Apenas a versão do Tampermonkey"
     },
     "Tampermonkey_won_t_inject_into_other_tab_types_anymore_": {
-        "message": "O Tampermonkey deixará de injetar noutros tipos de separador!"
+        "message": "O Tampermonkey deixará de injetar scripts noutros tipos de separador!"
     },
     "Templates": {
         "message": "Modelos"
@@ -1887,16 +1887,16 @@
         "message": "O modo de API do navegador requer uma permissão especial."
     },
     "The_diff_for_this_script_is_too_large_to_render": {
-        "message": "As diferenças deste script são muito grandes para serem renderizadas"
+        "message": "As diferenças deste script são demasiado grandes para serem apresentadas"
     },
     "The_downgraded_script_might_have_problems_to_read_its_stored_data_": {
-        "message": "O script desatualizado poderá encontrar problemas em ler a sua informação guardada!"
+        "message": "A versão anterior do script poderá ter problemas a ler os dados guardados!"
     },
     "The_origin_of_this_script_cant_be_determined_": {
         "message": "Aviso: não foi possível determinar a origem deste script.\nOu foi instalado de forma maliciosa por terceiros para roubar os seus dados privados, ou algumas definições básicas do navegador, do sistema operativo ou do hardware foram alteradas!\n\nAbra, reveja e guarde o script para o ativar."
     },
     "The_script_was_modified_locally_on_0date0__Updating_it_will_overwrite_your_changes_": {
-        "message": "O script foi modificado localmente em $date$. Atualizá-lo irá substituir as as suas alterações!",
+        "message": "O script foi modificado localmente em $date$. Atualizá-lo irá substituir as suas alterações!",
         "placeholders": {
             "date": {
                 "content": "$1"
@@ -1904,10 +1904,10 @@
         }
     },
     "The_script_was_successfully_deleted_": {
-        "message": "O script foi removido com sucesso."
+        "message": "O script foi eliminado com sucesso."
     },
     "The_script_was_successfully_moved_to_the_trash_": {
-        "message": "O script foi movido com sucesso para o lixo."
+        "message": "O script foi movido para o lixo com sucesso."
     },
     "The_update_url_has_changed_from_0oldurl0_to__0newurl0": {
         "message": "O URL de atualização mudou:\n '$oldurl$'\n para:\n '$newurl$'\n",
@@ -1925,10 +1925,10 @@
     },
     "There_are_no_active_scripts__Do_you_want_to_search_for_userscripts_": {
         "description": "A question asked by the service bot",
-        "message": "Não há scripts ativos. Queres pesquisar por userscripts?"
+        "message": "Não há scripts ativos. Quer procurar userscripts?"
     },
     "There_are_unsaved_changed_": {
-        "message": "Existem alterações por guardar.\nTem a certeza de que pretende sair do editor?"
+        "message": "Existem alterações por guardar.\nTem a certeza de que pretende fechar o editor?"
     },
     "There_is_an_update_for_0name0_avaiable_": {
         "message": "Existe uma atualização disponível para '$name$'. :)",
@@ -2028,13 +2028,13 @@
         "message": "Isto irá substituir as suas definições globais!"
     },
     "This_will_remove_all_remote_data_from_sync_Ok_": {
-        "message": "Esta ação vai remover todos os dados remotos da sincronização. Deseja continuar?"
+        "message": "Tem a certeza de que pretende eliminar todos os dados da sincronização?"
     },
     "This_will_remove_all_scripts_and_reset_all_settings_Ok_": {
-        "message": "Remover todos os scripts e repor todas as definições?"
+        "message": "Tem a certeza de que pretende eliminar todos os scripts e repor todas as definições?"
     },
     "This_will_restart_Tampermonkey_Ok_": {
-        "message": "Esta ação irá reiniciar o Tampermonkey. Deseja continuar?"
+        "message": "Tem a certeza de que pretende reiniciar o Tampermonkey?"
     },
     "Today": {
         "message": "Hoje"
@@ -2043,19 +2043,19 @@
         "message": "Alternar"
     },
     "Toggle_Block_Comment": {
-        "message": "Alternar bloco de comentário"
+        "message": "Alternar comentário de bloco"
     },
     "Toggle_Comment": {
-        "message": "Alternar comentários"
+        "message": "Alternar comentário"
     },
     "Toggle_Comment_Indented": {
-        "message": "Alternar comentário recuado"
+        "message": "Alternar comentário indentado"
     },
     "Toggle_Enable": {
         "message": "Ativar/desativar"
     },
     "Trace": {
-        "message": "Traço"
+        "message": "Rastreio"
     },
     "Track_from_disk": {
         "description": "A button to make the editor track changes from a file at the harddisk",
@@ -2074,10 +2074,10 @@
         "message": "Tratar como @match"
     },
     "Trigger_Update": {
-        "message": "Iniciar pesquisa de atualização"
+        "message": "Iniciar atualização"
     },
     "Trim_trailing_whitespace_from_modified_lines": {
-        "message": "Remover espaço em branco das linhas modificadas"
+        "message": "Remover os espaços no fim das linhas modificadas"
     },
     "Try_to_install_as_script": {
         "message": "Tentar instalar como script"
@@ -2120,7 +2120,7 @@
         "message": "Expandir tudo"
     },
     "Unique_running_scripts": {
-        "message": "Scripts únicos estão a ser executados"
+        "message": "Scripts distintos em execução"
     },
     "Unknown_method_0name0": {
         "message": "Método desconhecido: $name$",
@@ -2137,16 +2137,16 @@
         "message": "Atualizar"
     },
     "Update_Notification": {
-        "message": "Mostrar notificações de atualização do TM"
+        "message": "Mostrar notificação de atualização"
     },
     "Update_URL_": {
-        "message": "Atualizar URL"
+        "message": "URL de atualização"
     },
     "Update_check_is_disabled": {
         "message": "A verificação de atualizações deste script está desativada ou não é possível"
     },
     "Update_interval": {
-        "message": "Intervalo de atualizações"
+        "message": "Intervalo de atualização"
     },
     "Update_local_script_0name0_0uuid0": {
         "message": "Atualizar script local \"$name$\" ($uuid$)",
@@ -2174,10 +2174,10 @@
         "message": "MAIÚSCULAS"
     },
     "UserScripts_API": {
-        "message": "API dos UserScripts"
+        "message": "API UserScripts"
     },
     "UserScripts_API_Dynamic": {
-        "message": "API dinâmico do UserScripts"
+        "message": "API UserScripts dinâmica"
     },
     "User_domain_blacklist": {
         "message": "Lista negra de domínios do utilizador"
@@ -2198,7 +2198,7 @@
         "message": "Modificado"
     },
     "Userscript_Search": {
-        "message": "Pesquisar userscripts"
+        "message": "Pesquisa de userscripts"
     },
     "Userscript_search_integration_mode": {
         "message": "Integração da pesquisa de userscripts"
@@ -2227,16 +2227,16 @@
         }
     },
     "Utilities": {
-        "message": "Utilidades"
+        "message": "Utilitários"
     },
     "VSCode": {
         "message": "VSCode"
     },
     "Validate_if_given": {
-        "message": "Valide se determinado"
+        "message": "Validar se for indicado"
     },
     "Validate_if_supported": {
-        "message": "Valide se é suportado"
+        "message": "Validar se possível"
     },
     "Verbose": {
         "message": "Detalhado"
@@ -2245,7 +2245,7 @@
         "message": "Versão"
     },
     "View": {
-        "message": "Visualização"
+        "message": "Ver"
     },
     "Vim": {
         "message": "Vim"
@@ -2257,7 +2257,7 @@
         "message": "Aviso"
     },
     "Warning_unsafe_site_warnings_might_appear_": {
-        "message": "Aviso: podem aparecer avisos de sites inseguros se um script incluir URLs potencialmente prejudiciais."
+        "message": "Aviso: podem aparecer alertas de site não seguro se um script incluir URLs potencialmente prejudiciais."
     },
     "WebDAV": {
         "message": "WebDAV"
@@ -2276,14 +2276,14 @@
     },
     "Would_you_like_to_know_how_to_overwrite_or_extend_a_script_s_includes_and_or_excludes_": {
         "description": "A question asked by the service bot",
-        "message": "Gostavas de saber como substituir ou alargar as inclusões e/ou exclusões de um script?"
+        "message": "Gostaria de saber como substituir ou alargar as inclusões e/ou exclusões de um script?"
     },
     "Would_you_like_to_learn_how_to_export_and_import_your_scripts_": {
         "description": "A question asked by the service bot",
-        "message": "Gostavas de saber como exportar e importar os teus scripts?"
+        "message": "Gostaria de saber como exportar e importar os seus scripts?"
     },
     "Wrap_lines": {
-        "message": "Quebra de linha automática"
+        "message": "Quebra automática de linha"
     },
     "XHR_Security": {
         "message": "Segurança de XHR"
@@ -2292,13 +2292,13 @@
         "message": "Yandex.Disk"
     },
     "Yank_Sublime_Mark": {
-        "message": "Copiar Sublime Mark"
+        "message": "Colar o texto apagado até à Sublime Mark"
     },
     "Yes": {
         "message": "Sim"
     },
     "You_are_about_to_downgrade_a_UserScript": {
-        "message": "Atenção! Downgrade de userscript"
+        "message": "Atenção! Instalação de uma versão anterior do userscript"
     },
     "You_are_about_to_install_a_UserScript_": {
         "message": "Instalação de userscript"
@@ -2331,7 +2331,7 @@
         "message": "-- Por favor, escolha uma opção --"
     },
     "_not_set_": {
-        "message": "<não escolhido>"
+        "message": "<não definido>"
     },
     "by_0name0": {
         "message": "por $name$",
@@ -2354,43 +2354,43 @@
         "message": "Externos (@require e @resource)"
     },
     "severity_1": {
-        "message": "gravidade 1 (mais seguro)"
+        "message": "1 (mais seguro)"
     },
     "severity_10": {
-        "message": "gravidade 10 (menos seguro)"
+        "message": "10 (menos seguro)"
     },
     "severity_2": {
-        "message": "gravidade 2"
+        "message": "2"
     },
     "severity_3": {
-        "message": "gravidade 3"
+        "message": "3"
     },
     "severity_4": {
-        "message": "gravidade 4"
+        "message": "4"
     },
     "severity_5": {
-        "message": "gravidade 5"
+        "message": "5"
     },
     "severity_6": {
-        "message": "gravidade 6"
+        "message": "6"
     },
     "severity_7": {
-        "message": "gravidade 7"
+        "message": "7"
     },
     "severity_8": {
-        "message": "gravidade 8"
+        "message": "8"
     },
     "severity_9": {
-        "message": "gravidade 9"
+        "message": "9"
     },
     "some_secs": {
         "message": "alguns"
     },
     "strict_mode": {
-        "message": "Modo estrito"
+        "message": "modo estrito"
     },
     "top_level_await": {
-        "message": "espera de nível superior"
+        "message": "await de nível superior"
     },
     "v0version0": {
         "message": "v$version$",
