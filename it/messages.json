@@ -569,7 +569,7 @@
         "message": "Menu contestuale"
     },
     "Controls_how_deleted_scripts_are_handled__0enabled0_moves_scripts_to_a_virtual_trash__0disabled0_permanently_deletes_scripts__0cleanAfterSession0_automatically_deletes_all_on_session_end_": {
-        "message": "Controlla come vengono gestiti gli script eliminati.\n'%enabled%' sposta gli script in un cestino virtuale per un'eventuale recupero.\n'%disabled%' elimina definitivamente gli script dopo conferma.\n'%cleanAfterSession%' svuota automaticamente il cestino al termine della sessione del browser.",
+        "message": "Controlla come vengono gestiti gli script eliminati.\n'$enabled$' sposta gli script in un cestino virtuale per un'eventuale recupero.\n'$disabled$' elimina definitivamente gli script dopo conferma.\n'$cleanAfterSession$' svuota automaticamente il cestino al termine della sessione del browser.",
         "placeholders": {
             "enabled": {
                 "content": "$1"

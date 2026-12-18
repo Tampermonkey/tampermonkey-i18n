@@ -297,7 +297,7 @@
         "message": "Tryb konfiguracji"
     },
     "Controls_how_deleted_scripts_are_handled__0enabled0_moves_scripts_to_a_virtual_trash__0disabled0_permanently_deletes_scripts__0cleanAfterSession0_automatically_deletes_all_on_session_end_": {
-        "message": "Kontroluje, jak są traktowane usunięte skrypty. '%enabled%' przenosi skrypty do wirtualnego kosza na możliwą odzyskanie. '%disabled%' trwale usuwa skrypty po potwierdzeniu. '%cleanAfterSession%' automatycznie czyści kosz po zakończeniu sesji przeglądarki.",
+        "message": "Kontroluje, jak są traktowane usunięte skrypty. '$enabled$' przenosi skrypty do wirtualnego kosza na możliwą odzyskanie. '$disabled$' trwale usuwa skrypty po potwierdzeniu. '$cleanAfterSession$' automatycznie czyści kosz po zakończeniu sesji przeglądarki.",
         "placeholders": {
             "enabled": {
                 "content": "$1"
@@ -1097,7 +1097,7 @@
         "message": "Ta opcja pozwala stronie domowej rozszerzenia Tampermonkey i niektórym stronom udostępniającym skrypt określić wersję Tampermonkey i niektóre informacje o skrypcie (zainstalowany, wersja, włączony)."
     },
     "This_script_does_not_provide_any__include_information_": {
-        "message": "Skrypt nie zawiera żadnych reguł @include."
+        "message": "Skrypt nie zawiera żadnych reguł @include ani @match."
     },
     "This_script_has_access_to_https_pages": {
         "message": "Ten skrypt ma dostęp do stron https."

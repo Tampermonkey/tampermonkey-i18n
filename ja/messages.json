@@ -188,7 +188,7 @@
         "message": "再読み込みが必要です: \n保存していない変更はすべて失われます!"
     },
     "A_request_to_a_cross_origin_resource_is_nothing_unusual__You_just_have_to_check_whether_this_script_has_a_good_reason_to_access_this_domain__For_example_there_are_only_a_very_few_reasons_for_a_userscript_to_contact_your_bank__Please_note_that_userscript_authors_can_avoid_this_dialog_by_adding_@connect_tags_to_their_scripts__You_can_change_your_opinion_at_any_time_at_the_scripts_settings_tab_": {
-        "message": "オリジン間リソースへのリクエストは珍しいことではありません。\nこのスクリプトにこのドメインにアクセスする正当な理由があるかどうかを確認する必要があります。\n例えば、ユーザー スクリプトがご利用の銀行に問い合わせる理由はごくわずかです。\n\nユーザー スクリプトの作者は、スクリプトに [url=$connect$]@connect タグ[/url]を追加することで、\nこのダイアログを回避できることにご注意ください。\n\nあなたがどう判断した場合でも、スクリプトの[url=$settings$]設定タブ[/url]でいつでも変更できます。",
+        "message": "オリジン間リソースへのリクエストは珍しいことではありません。\nこのスクリプトにこのドメインにアクセスする正当な理由があるかどうかを確認する必要があります。\n例えば、ユーザー スクリプトがご利用の銀行に問い合わせる理由はごくわずかです。\n\nユーザー スクリプトの作者は、スクリプトに [url=$connect$]@connect タグ[/url]を追加することで、このダイアログを回避できることにご注意ください。\n\nあなたがどう判断した場合でも、スクリプトの[url=$settings$]設定タブ[/url]でいつでも変更できます。",
         "placeholders": {
             "connect": {
                 "content": "$1"
@@ -569,7 +569,7 @@
         "message": "コンテキスト メニュー"
     },
     "Controls_how_deleted_scripts_are_handled__0enabled0_moves_scripts_to_a_virtual_trash__0disabled0_permanently_deletes_scripts__0cleanAfterSession0_automatically_deletes_all_on_session_end_": {
-        "message": "削除されたスクリプトの扱いを制御します。「%enabled%」はスクリプトを仮想ごみ箱に移動して、復元可能な状態で保持します。「%disabled%」は確認後にスクリプトを完全に削除します。「%cleanAfterSession%」はブラウザーのセッション終了後にごみ箱を自動的に空にします。",
+        "message": "削除されたスクリプトの扱いを制御します。「$enabled$」はスクリプトを仮想ごみ箱に移動して、復元可能な状態で保持します。「$disabled$」は確認後にスクリプトを完全に削除します。「$cleanAfterSession$」はブラウザーのセッション終了後にごみ箱を自動的に空にします。",
         "placeholders": {
             "enabled": {
                 "content": "$1"
@@ -727,7 +727,7 @@
     },
     "Do_you_want_to_use_an_external_editor_to_edit_your_scripts__nWould_you_like_to_know_how_to_set_this_up_": {
         "description": "A question asked by the service bot",
-        "message": "外部エディターでスクリプトを編集したいですか? これを設定する方法を知りたいですか?"
+        "message": "外部エディターでスクリプトを編集したいですか?\nこれを設定する方法を知りたいですか?"
     },
     "Document_End": {
         "message": "文書の末尾"
@@ -1988,7 +1988,7 @@
         "message": "このオプションを使用すると、Tampermonkey のホームページといくつかのスクリプト配布ページで、Tampermonkey のバージョンと基本的なスクリプトの情報を取得できます (インストール済み、バージョン、有効/無効)。"
     },
     "This_script_does_not_provide_any__include_information_": {
-        "message": "このスクリプトは @include 情報を何も提供しません。"
+        "message": "このスクリプトは @include または @match 情報を何も提供しません。"
     },
     "This_script_does_not_require_any_special_powers_": {
         "message": "このスクリプトは特殊な権限を必要としません。"
@@ -2354,6 +2354,14 @@
     },
     "_not_set_": {
         "message": "<未設定>"
+    },
+    "by_0name0": {
+        "message": "作成者: $name$",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
     },
     "connect_mode": {
         "message": "@connect 文を確認"
