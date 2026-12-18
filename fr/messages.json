@@ -78,6 +78,70 @@
             }
         }
     },
+    "0number0_Bytes": {
+        "message": "$number$ o",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_GB": {
+        "message": "$number$ Go",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_KB": {
+        "message": "$number$ Ko",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_MB": {
+        "message": "$number$ Mo",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_TB": {
+        "message": "$number$ To",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_days": {
+        "message": "$number$ j",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_hours": {
+        "message": "$number$ h",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
+    "0number0_minutes": {
+        "message": "$number$ min",
+        "placeholders": {
+            "number": {
+                "content": "$1"
+            }
+        }
+    },
     "15_Seconds": {
         "message": "15 secondes"
     },
@@ -159,6 +223,12 @@
                 "content": "$1"
             }
         }
+    },
+    "Add_cursor_to_next_line": {
+        "message": "Ajouter un curseur à la ligne suivante"
+    },
+    "Add_cursor_to_prev_line": {
+        "message": "Ajouter un curseur à la ligne précédente"
     },
     "Add_new_script___": {
         "message": "Créer un nouveau script..."
@@ -321,11 +391,17 @@
     "Auto_syntax_check_on_typing": {
         "message": "Vérification automatique de la syntaxe lors de l'écriture"
     },
+    "Autocomplete": {
+        "message": "Autocomplétion"
+    },
     "Automatic_installation": {
         "message": "Installation automatique"
     },
     "Automatically_added_user_includes_for_compatibility_reasons_": {
         "message": "Certains utilisateurs inclus ont été ajoutés automatiquement pour des raisons de compatibilité!"
+    },
+    "Back_or_close": {
+        "message": "Retour ou fermer"
     },
     "Beginner": {
         "message": "Débutant"
@@ -574,6 +650,9 @@
     },
     "Developer": {
         "message": "Développeur"
+    },
+    "Developer_Mode": {
+        "message": "Mode développeur"
     },
     "Disable": {
         "message": "Désactiver"
@@ -839,6 +918,12 @@
     "Find_Under_Previous": {
         "message": "Chercher sous le précédent"
     },
+    "Find_incremental": {
+        "message": "Recherche incrémentale"
+    },
+    "Find_incremental_reverse": {
+        "message": "Recherche incrémentale inversée"
+    },
     "Fix_wrappedJSObject_property_access": {
         "message": "Répare l'accès wrappedJSObject"
     },
@@ -1091,6 +1176,9 @@
     "Learn_more": {
         "message": "En savoir plus"
     },
+    "Legacy": {
+        "message": "Ancien"
+    },
     "Limited_runtime_host_permissions_might_break_some_Tampermonkey_features_": {
         "message": "Des autorisations d'hôte d'exécution limitées peuvent empêcher certaines fonctionnalités de Tampermonkey telles que la mise à jour de script, GM_xmlhttpRequest et autres.!"
     },
@@ -1150,6 +1238,9 @@
     "Modify": {
         "message": "Modifier"
     },
+    "Modifying_a_script_will_disable_automatic_script_updates_": {
+        "message": "Modifier un script désactivera ses mises à jour automatiques !"
+    },
     "Move_Line_Down": {
         "message": "Déplacer la ligne vers le bas"
     },
@@ -1182,6 +1273,12 @@
     },
     "Next_Problem": {
         "message": "Problème suivant"
+    },
+    "Next_tab": {
+        "message": "Onglet suivant"
+    },
+    "Next_theme": {
+        "message": "Thème suivant"
     },
     "No": {
         "message": "Non"
@@ -1283,6 +1380,9 @@
     "Original_matches": {
         "message": "Correspondance originale"
     },
+    "Overwrite": {
+        "message": "Écraser"
+    },
     "Page_Filter_Mode": {
         "message": "Mode de filtre de page"
     },
@@ -1321,6 +1421,10 @@
     "Please_wait___": {
         "message": "Veuillez patienter..."
     },
+    "Position": {
+        "description": "Script table header",
+        "message": "#"
+    },
     "Position_": {
         "message": "Position"
     },
@@ -1332,6 +1436,9 @@
     },
     "Prev_Problem": {
         "message": "Problème précédent"
+    },
+    "Previous_tab": {
+        "message": "Onglet précédent"
     },
     "Process_with_Chrome": {
         "message": "Traiter avec le navigateur"
@@ -1565,6 +1672,9 @@
     "Select_All": {
         "message": "Tout sélectionner"
     },
+    "Select_All_Occurrences": {
+        "message": "Sélectionner toutes les occurrences"
+    },
     "Select_Bookmarks": {
         "message": "Sélectionner les favoris"
     },
@@ -1610,6 +1720,9 @@
     "Size": {
         "message": "Taille"
     },
+    "Skip_and_select_next_occurrence": {
+        "message": "Ignorer et sélectionner l'occurrence suivante"
+    },
     "Skip_timeout__0seconds0_seconds_": {
         "message": "Ignorer le timeout ($seconds$ secondes)",
         "placeholders": {
@@ -1620,6 +1733,9 @@
     },
     "Smart": {
         "message": "Intelligent"
+    },
+    "Smart_Backspace": {
+        "message": "Retour arrière intelligent"
     },
     "Some_URLs_are_restricted_by_a_setting_": {
         "message": "Certaines URL sont restreintes par un paramètre !"
@@ -1644,6 +1760,9 @@
     },
     "Split_into_Lines": {
         "message": "Diviser en lignes"
+    },
+    "Split_selection_by_line": {
+        "message": "Diviser la sélection par ligne"
     },
     "Start": {
         "message": "Démarrer"
@@ -1680,6 +1799,9 @@
     },
     "Sync_Type": {
         "message": "Type"
+    },
+    "Sync_failed": {
+        "message": "Échec de la synchronisation"
     },
     "Sync_finished": {
         "message": "Synchronisation terminée"
@@ -1772,6 +1894,14 @@
     "The_origin_of_this_script_cant_be_determined_": {
         "message": "Attention : L'origine de ce script ne peut être déterminée.\nSoit il a été installé par un tiers malveillant pour voler vos données privées ou certains paramètres de base de votre navigateur, votre système d'exploitation ou votre matériel a changé !\n\nVeuillez ouvrir, vérifier et enregistrer le script pour l'activer."
     },
+    "The_script_was_modified_locally_on_0date0__Updating_it_will_overwrite_your_changes_": {
+        "message": "Le script a été modifié localement le $date$. Le mettre à jour écrasera vos modifications !",
+        "placeholders": {
+            "date": {
+                "content": "$1"
+            }
+        }
+    },
     "The_script_was_successfully_deleted_": {
         "message": "Le script a été supprimé avec succès."
     },
@@ -1844,6 +1974,9 @@
     },
     "This_script_has_full_web_access": {
         "message": "Ce script a un accès total à internet."
+    },
+    "This_script_has_local_modifications_and_needs_to_be_updated_manually": {
+        "message": "Ce script a des modifications locales et doit être mis à jour manuellement !"
     },
     "This_script_is_blacklisted_": {
         "message": "Ce script est sur liste noire !"
@@ -2041,6 +2174,9 @@
     "UserScripts_API": {
         "message": "API des UserScripts"
     },
+    "UserScripts_API_Dynamic": {
+        "message": "API UserScripts dynamique"
+    },
     "User_domain_blacklist": {
         "message": "Liste noire de domaines de l'utilisateur"
     },
@@ -2090,6 +2226,9 @@
     },
     "Utilities": {
         "message": "Utilitaires"
+    },
+    "VSCode": {
+        "message": "VSCode"
     },
     "Validate_if_given": {
         "message": "Valider si donné"
@@ -2141,6 +2280,9 @@
         "description": "Une question posée par le bot de service",
         "message": "Vous souhaitez apprendre à exporter et importer vos scripts ?"
     },
+    "Wrap_lines": {
+        "message": "Retour à la ligne automatique"
+    },
     "XHR_Security": {
         "message": "Sécurité XHR"
     },
@@ -2188,6 +2330,14 @@
     },
     "_not_set_": {
         "message": "<non défini>"
+    },
+    "by_0name0": {
+        "message": "par $name$",
+        "placeholders": {
+            "name": {
+                "content": "$1"
+            }
+        }
     },
     "connect_mode": {
         "message": "Vérifier @connect"
@@ -2239,5 +2389,13 @@
     },
     "top_level_await": {
         "message": "top-level await"
+    },
+    "v0version0": {
+        "message": "v$version$",
+        "placeholders": {
+            "version": {
+                "content": "$1"
+            }
+        }
     }
 }
